@@ -81,32 +81,88 @@ footer{margin:3rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line);colo
 </head>
 <body>
 <h1>Fart Chaos: Privacy Policy</h1>
-<p>Last updated: 20 November 2026</p>
-<p>Fart Chaos is a party racing game: critters on round rafts race and crew up with friends on the same Wi-Fi, with</p>
-<p>bots filling the empty seats. It has no account, no sign-in and no game server of our own.</p>
+<p>Last updated: 30 November 2026</p>
+<p>Fart Chaos is a party racing game: critters on round rafts race and crew up with friends, on the same Wi-Fi or over</p>
+<p>the internet, with bots filling the empty seats. It has no account and no sign-in, and the races run phone to phone:</p>
+<p>our only server is a small lobby that introduces phones to each other and keeps friends lists,</p>
+<p>friend requests and the daily leaderboard.</p>
 <h2>What stays on your phone</h2>
 <ul><li><b>Your player name, your critter&#x27;s look, your settings, your stats and what you bought</b> are kept only on your</li></ul>
 <p>phone, in the game&#x27;s save file. Android may include that save file (and nothing else from the game) in your</p>
 <p>phone&#x27;s own backup to your Google account or in a transfer to a new phone; you can turn that off in Android&#x27;s</p>
 <p>backup settings. Uninstalling the game deletes it from the phone.</p>
 <ul><li><b>A random player id</b> is made on first launch. It is not linked to you, your phone or any account; it only lets</li></ul>
-<p>you get your seat back if you drop out of a match.</p>
+<p>you get your seat back if you drop out of a match. Only the phone hosting your room receives it; the other phones</p>
+<p>only ever see a scrambled form of it (a hash) that can&#x27;t be turned back into it.</p>
+<ul><li><b>A random lobby secret and your friend code.</b> A second random number, also made on first launch, is how our</li></ul>
+<p>lobby recognises your phone for friends, invites and the daily leaderboard. Only your phone and our lobby ever see</p>
+<p>it. Your 8-character friend code is made from it (it can&#x27;t be turned back into the secret); you share the code</p>
+<p>yourself, and the other phones in a room see it so you can add each other as friends.</p>
+<ul><li><b>A copy of your friends list</b> stays on your phone, so FRIENDS can show it without a connection. The list</li></ul>
+<p>itself is kept by our lobby (see &quot;Friends&quot; below), because a friend request has to reach the other player.</p>
+<ul><li><b>Whether a newer version is out</b>: Google Play tells the game (see &quot;Third-party services&quot;); nothing about you is</li></ul>
+<p>sent to us for it.</p>
 <h2>Playing with friends nearby</h2>
 <p>When you open or join a room, the game talks directly to the other phones on the same Wi-Fi network (or phone</p>
-<p>hotspot). It sends them your player name, your critter&#x27;s look, your random player id and what you do in the race,</p>
-<p>and it announces open rooms on that local network so nearby players can find them. If you type a host&#x27;s IP address,</p>
+<p>hotspot). It sends them your player name, your critter&#x27;s look, your friend code and what you do in the race (and</p>
+<p>the room&#x27;s host your random player id), and it announces open rooms on that local network so nearby players can find them. If you type a host&#x27;s IP address,</p>
 <p>the game connects only to that address. Nothing of this goes to us or to a server on the internet, and nothing is</p>
 <p>kept after the match. There is no chat and no voice.</p>
+<h2>Playing over the internet</h2>
+<p>With an internet connection, QUICK MATCH and room codes use our lobby, which runs on Cloudflare, to find the other</p>
+<p>players. The lobby receives the room code, how many players are in the room, the game&#x27;s version and, as with any</p>
+<p>internet connection, your phone&#x27;s IP address, from which Cloudflare tells it your continent (so QUICK MATCH can put</p>
+<p>you with players near you). It keeps a room&#x27;s entry only while the room is open; finding and joining a room never</p>
+<p>sends it your player name. The phones in a room then connect to each other directly, so the other players&#x27; phones</p>
+<p>receive your IP address together with what is listed above (player name, critter look, friend code, what you do in</p>
+<p>the race; the host also your random player id). When two phones can&#x27;t connect directly, the race can pass through</p>
+<p>Cloudflare&#x27;s relay servers, which forward it without keeping it. Cloudflare&#x27;s policy:</p>
+<p><a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></p>
+<h2>Friends, the daily leaderboard and invites</h2>
+<p>These use the same lobby. Your phone identifies itself with its lobby secret, which the lobby turns into your friend</p>
+<p>code at once and never stores.</p>
+<ul><li><b>Friend requests.</b> When you add someone by their friend code, the lobby keeps the request (your friend code,</li></ul>
+<p>player name and critter look, and their friend code) until they accept or decline it, you take it back, or 30</p>
+<p>days pass. They see your name and look with the request.</p>
+<ul><li><b>Friends.</b> Once a request is accepted, the lobby keeps the two friend codes and when you became friends, until</li></ul>
+<p>either of you removes the other. Only accepted friends see your online status, your open room and your daily</p>
+<p>times; someone who only knows your code sees nothing.</p>
+<ul><li><b>Online status and room invites.</b> While the home or FRIENDS screen is open, or while you host an open room, your</li></ul>
+<p>phone tells the lobby you&#x27;re there, with your player name, your critter&#x27;s look, your friend code and the code of</p>
+<p>an open room you&#x27;re hosting. The lobby keeps your friend code, name, look and when it first and last saw you for</p>
+<p>30 days after your last visit (an open room only while it is open), so your friends see your name and whether</p>
+<p>you&#x27;re online. An invite you send a friend into your room (INVITE in a room) goes only to an accepted friend and</p>
+<p>waits for them at most 10 minutes.</p>
+<ul><li><b>DAILY RACE leaderboard.</b> When you finish a daily race, your time, player name, critter&#x27;s look and friend code</li></ul>
+<p>go to the lobby and are kept for 3 days. Everyone sees the day&#x27;s top 50 with names, looks and times (never friend</p>
+<p>codes); your friends also see your time. Names that break our basic word filter show as &quot;Player&quot;.</p>
+<ul><li><b>Invite links and rewards.</b> SHARE INVITE LINK opens your phone&#x27;s share sheet; you choose the app it goes to, and</li></ul>
+<p>the link carries your friend code and your room&#x27;s code. Before a phone goes into the room from a link, it asks</p>
+<p>the lobby whether that room is still open. If someone installs the game from a link, Google Play passes the</p>
+<p>link&#x27;s room and friend code to the new install (the Play install referrer) on its first launch; nothing else is</p>
+<p>read from it. After that player&#x27;s first race their phone tells the lobby, which keeps the new player&#x27;s friend</p>
+<p>code, the inviting friend code, when, and whether the inviter&#x27;s phone has been told, so the inviter can collect</p>
+<p>the reward. So that each phone counts as a new player only once, even if the game&#x27;s data is cleared, the phone</p>
+<p>also sends a scrambled form (a one-way hash) of its Android device ID; the ID itself never leaves the phone, and</p>
+<p>the hash can&#x27;t be turned back into it. These invite records are kept so a reward can&#x27;t be claimed twice; email us</p>
+<p>to have yours deleted.</p>
+<ul><li><b>Limits against abuse</b> count requests by a scrambled form of your IP address (a salted hash whose salt changes</li></ul>
+<p>every day); the counts are deleted within a day. Your IP address itself isn&#x27;t stored.</p>
 <h2>Third-party services</h2>
-<ul><li><b>Google AdMob</b> shows one ad after a finished three-round show to players who have not bought Remove Ads or the</li></ul>
-<p>Supporter Pack, and one more ad only when you choose WATCH AD in MY CRITTER to get a hat. AdMob may use the advertising identifier to serve and measure ads; the ads are limited to ones</p>
+<ul><li><b>Google AdMob</b> shows an ad between games (after a finished three-round show, or when you go back to the menu</li></ul>
+<p>after a race), at most one every few minutes, to players who have not bought Remove Ads or the Supporter Pack.</p>
+<p>Other ads play only when you choose them: WATCH AD in WARDROBE for a hat, TRY IT in the shop to wear an item for</p>
+<p>a race, DOUBLE IT for a race&#x27;s trophies, and free trophies on the TROPHIES page (trophies only buy looks and never change the race; they are earned by playing,</p>
+<p>and the Starter Pack also includes some). AdMob may use the advertising identifier to serve and measure ads; the ads are limited to ones</p>
 <p>suitable for a general audience with parental guidance (Google&#x27;s &quot;PG&quot; rating). In the EEA and UK you are asked for</p>
 <p>consent through Google&#x27;s consent form before any ad loads (if the form can&#x27;t be reached, no ads load until it</p>
 <p>can), and you can change your choice in Settings → Ad privacy choices. Google&#x27;s policy:</p>
 <p><a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></p>
 <ul><li><b>RevenueCat</b> processes purchase receipts so your packs can be restored on a new phone. It receives an anonymous</li></ul>
 <p>app user id and the store receipt, never your name or email. Policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
-<ul><li><b>Google Play</b> handles payment.</li></ul>
+<ul><li><b>Google Play</b> handles payment and installs. The game asks Google Play (its in-app updates service) whether a</li></ul>
+<p>newer version is out; if one is, the game shows UPDATE AVAILABLE, and UPDATE NOW opens the game&#x27;s page in the Play</p>
+<p>Store. Google&#x27;s policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <h2>Crash reports and usage statistics</h2>
 <p>Google Firebase Analytics records how the game is used (events such as &quot;training finished&quot;, &quot;race started&quot;,</p>
 <p>&quot;race finished&quot; with your place and time, &quot;daily race finished&quot; and how long loading took, with an app-instance</p>
@@ -121,6 +177,8 @@ footer{margin:3rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line);colo
 <p>The game is meant for ages 13 and up and does not knowingly collect data from children.</p>
 <h2>Changes and contact</h2>
 <p>If this policy changes, the date above changes with it. Questions or a request to delete data: email</p>
-<p>infivlabs@gmail.com.</p>
+<p>infivlabs@gmail.com (include your friend code, shown on the FRIENDS screen, so we can find what the lobby holds).</p>
+<p>Removing a friend in FRIENDS deletes that friendship at once; everything else the lobby keeps is deleted on its own</p>
+<p>after the times above, except friendships you haven&#x27;t removed and invite records, which we delete when you ask.</p>
 </body>
 </html>
