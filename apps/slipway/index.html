@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Slipway: Arrow Puzzle Offline – tap the arrows off the board (Android)</title>
-<meta name="description" content="Slipway is a free offline arrow puzzle for Android. Tap each arrow off the board, including arrows that bend, clear the grid and collect riso prints. New daily puzzle, no Wi-Fi needed.">
+<title>Pressout: Snake Arrow Puzzle for Android, offline with a Daily Print</title>
+<meta name="description" content="Pressout is an offline arrow puzzle for Android: tap snake-like arrows off the board, print a picture for every clear and play one Daily Print board a day. No account.">
 <link rel="canonical" href="https://infivlabs.github.io/apps/slipway/">
 <link rel="icon" href="icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="InfiV Labs">
-<meta property="og:title" content="Slipway: Arrow Puzzle Offline">
-<meta property="og:description" content="Tap each arrow off the board. Clear it and print a picture for your album. Offline, with a new puzzle every day.">
+<meta property="og:title" content="Pressout: Snake Arrow Puzzle">
+<meta property="og:description" content="Tap the snake arrows off the board. Clear it and print a picture for your album. Offline, with a Daily Print board every day.">
 <meta property="og:image" content="https://infivlabs.github.io/apps/slipway/feature.png">
 <meta property="og:url" content="https://infivlabs.github.io/apps/slipway/">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,9 +24,12 @@ header a.back{color:#fff;opacity:.8;display:inline-block;padding:.75rem 0;text-d
 .top{display:flex;gap:1.1rem;align-items:center}
 .icon{border-radius:22%;flex:none}
 h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.05;margin:.2rem 0;text-shadow:3px 3px 0 #FF4F9A}
+.was{margin:-.6rem 0 1.2rem;font-size:.9rem;opacity:.85}
 h1 small{display:block;font-size:.4em;letter-spacing:.12em;color:#FFC20E;text-shadow:none}
 .lead{font-size:1.1rem;margin:.6rem 0 1.2rem;max-width:36rem}
 .button{display:inline-block;padding:.85rem 1.4rem;border-radius:6px;background:#FFC20E;color:#1D1F26;font-weight:700;text-decoration:none;box-shadow:3px 3px 0 #FF4F9A}
+.actions{display:flex;flex-wrap:wrap;gap:.9rem 1.2rem;align-items:center}
+.button.web{background:#fff;box-shadow:3px 3px 0 #1D1F26}
 h2{font-size:1.5rem;margin:2.4rem 0 .8rem}
 h3{margin:1.4rem 0 .3rem}
 a{color:var(--blue)}
@@ -42,34 +45,162 @@ footer a{display:inline-block;padding:.75rem .4rem .75rem 0}
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["VideoGame", "MobileApplication"],
+      "@type": [
+        "VideoGame",
+        "MobileApplication"
+      ],
       "@id": "https://infivlabs.github.io/apps/slipway/#game",
-      "name": "Slipway: Arrow Puzzle Offline",
-      "alternateName": "Slipway",
+      "name": "Pressout: Snake Arrow Puzzle",
+      "alternateName": [
+        "Pressout",
+        "Slipway (former name, com.infivlabs.slipway)"
+      ],
       "url": "https://infivlabs.github.io/apps/slipway/",
-      "description": "An offline arrow puzzle: tap each arrow so it slides off the board the way it points, including arrows that bend around corners. Clearing a board prints a picture for your album. A new Daily Print puzzle every day.",
+      "description": "Pressout is an offline arrow puzzle for Android. Tap an arrow and it slides off the board the way it points, bending like a snake around corners, if its lane is clear. Clearing a board prints a two-colour riso picture into a collectible album. One Daily Print board a day, the same for everyone. No account.",
       "image": "https://infivlabs.github.io/apps/slipway/feature.png",
-      "screenshot": ["https://infivlabs.github.io/apps/slipway/shot1.jpg", "https://infivlabs.github.io/apps/slipway/shot2.jpg", "https://infivlabs.github.io/apps/slipway/shot6.jpg"],
-      "genre": ["Puzzle", "Logic puzzle", "Casual"],
+      "screenshot": [
+        "https://infivlabs.github.io/apps/slipway/shot1.jpg",
+        "https://infivlabs.github.io/apps/slipway/shot2.jpg",
+        "https://infivlabs.github.io/apps/slipway/shot4.jpg",
+        "https://infivlabs.github.io/apps/slipway/shot5.jpg"
+      ],
+      "genre": [
+        "Puzzle",
+        "Logic puzzle",
+        "Arrow puzzle"
+      ],
       "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
       "operatingSystem": "Android",
       "gamePlatform": "Android",
-      "inLanguage": ["en", "es", "ja"],
+      "inLanguage": [
+        "en",
+        "es",
+        "ja",
+        "pt",
+        "id",
+        "hi",
+        "ar"
+      ],
       "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://play.google.com/store/apps/details?id=com.infivlabs.slipway&referrer=utm_source%3Dsite%26utm_campaign%3Dslipway_offer"
+      },
       "playMode": "SinglePlayer",
+      "numberOfPlayers": {
+        "@type": "QuantitativeValue",
+        "value": 1
+      },
+      "featureList": [
+        "Arrows that bend like snakes",
+        "A print for every cleared board, collected in an album of three editions",
+        "Boards shaped like the picture they print, each in its own colours",
+        "One Daily Print board a day, the same for everyone",
+        "Hold an arrow to see its lane",
+        "Retry as often as you like; no energy timers",
+        "Works offline with no account",
+        "Screen-reader labels, left-handed tools, high-contrast inks, dark theme"
+      ],
       "installUrl": "https://play.google.com/store/apps/details?id=com.infivlabs.slipway&referrer=utm_source%3Dsite%26utm_campaign%3Dslipway_schema",
-      "dateModified": "2026-11-26",
-      "publisher": {"@id": "https://infivlabs.github.io/#org"}
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.infivlabs.slipway"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Google Play package",
+        "value": "com.infivlabs.slipway"
+      },
+      "datePublished": "2026-11-12",
+      "dateModified": "2026-12-04",
+      "publisher": {
+        "@id": "https://infivlabs.github.io/#org"
+      }
     },
-    {"@type": "Organization", "@id": "https://infivlabs.github.io/#org", "name": "InfiV Labs", "url": "https://infivlabs.github.io/", "email": "infivlabs@gmail.com"},
+    {
+      "@type": "Organization",
+      "@id": "https://infivlabs.github.io/#org",
+      "name": "InfiV Labs",
+      "url": "https://infivlabs.github.io/",
+      "email": "infivlabs@gmail.com"
+    },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "How do you play an arrow puzzle?", "acceptedAnswer": {"@type": "Answer", "text": "Tap an arrow and it slides off the board in the direction it points, but only if nothing blocks its lane. Clear every arrow to finish the board. In Slipway some arrows bend around corners and slide out along their own body."}},
-        {"@type": "Question", "name": "Does Slipway work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every board, the Daily Print and the album work with no Wi-Fi or mobile data, and there is no account."}},
-        {"@type": "Question", "name": "Is every board solvable?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Boards are built backwards from an empty grid, so every board has at least one order that clears it."}},
-        {"@type": "Question", "name": "Is Slipway free?", "acceptedAnswer": {"@type": "Answer", "text": "Slipway is free to play with ads between some boards. Remove Ads is a one-time purchase, and the optional Slipway Pass subscription removes ads and adds unlimited hints."}},
-        {"@type": "Question", "name": "Is there a daily arrow puzzle?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Daily Print is a new board every day, the same one for everyone, with a streak to keep."}}
+        {
+          "@type": "Question",
+          "name": "How do you play an arrow puzzle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap an arrow and it slides off the board in the direction it points, but only if nothing blocks its lane. Clear every arrow to finish the board."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a snake arrow puzzle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A tap-away arrow puzzle where arrows can bend around corners. When you tap one, its head leads and its body follows the same path out, so a bent arrow can block two lanes at once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Pressout work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every board, the Daily Print and the album work with no Wi-Fi or mobile data. Ads and purchases need a connection; the game does not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is every board solvable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Boards are built backwards from an empty grid, so every board has at least one order that clears it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Pressout have ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but no ad interrupts the first nine boards. After that an ad can follow a cleared board, never a retry, at least two and a half minutes apart and at most eight a day, and a banner shows on the Album tab. Remove Ads is a one-time purchase, and the optional yearly Pressout Pass also removes ads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Pressout different from other arrow puzzles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each cleared board presses a two-colour riso print into an album of three editions, each board comes in its own colours, retries never cost anything and there are no energy timers. It also has screen-reader labels, left-handed tools and high-contrast inks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a daily arrow puzzle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Daily Print is a fresh board every day, the same one for everyone, with a streak to keep. You can share a card that shows your print but never the solution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happened to Slipway?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Slipway was renamed Pressout in December 2026. It is the same game and the same Google Play listing (package com.infivlabs.slipway)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Pressout need an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Progress stays on your phone. The privacy policy covers what the ads, analytics and purchase services collect."
+          }
+        }
       ]
     }
   ]
@@ -81,29 +212,34 @@ footer a{display:inline-block;padding:.75rem .4rem .75rem 0}
 <div>
 <a class="back" href="/">← InfiV Labs</a>
 <div class="top">
-<img class="icon" src="icon.png" alt="Slipway app icon: a bent blue arrow" width="88" height="88">
-<h1><small>ARROW PUZZLE</small>Slipway</h1>
+<img class="icon" src="icon.png" alt="Pressout app icon: a tangle of arrows with one sliding out of the top" width="88" height="88">
+<h1><small>ARROW PUZZLE</small>Pressout</h1>
 </div>
 <p class="lead">Tap each arrow off the board. Clear it and the empty grid prints a picture for your album. A calm logic puzzle that plays offline.</p>
+<p class="was">Pressout was called Slipway until December 2026 (Google Play package com.infivlabs.slipway). Updated 4 Dec 2026.</p>
+<div class="actions">
 <a class="button" href="https://play.google.com/store/apps/details?id=com.infivlabs.slipway&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dslipway_page">Get it on Google Play</a>
+<a class="button web" href="daily/">Play today's board in your browser</a>
+</div>
 </div>
 </header>
 
 <main>
-<p><strong>Slipway</strong> is an arrow puzzle game for Android. Every arrow wants to leave the board the way it
+<p><strong>Pressout</strong> is an arrow puzzle game for Android. Every arrow wants to leave the board the way it
 points, but only one with a clear lane can go. Pick the right order and the board empties; pick wrong and the arrow
-bumps whatever is in the way and springs back. Some arrows bend around corners like a snake and slide out along their
-own body, which makes you look further ahead than a straight-arrow game does.</p>
+bumps whatever is in the way and springs back. The arrows bend around corners like a snake and slide out along their
+own body, so you have to look further ahead than the arrow's head. From board 4 on, every board is shaped like the
+picture it prints.</p>
 
 <h2>Screenshots</h2>
 <ul class="shots">
-<li><img src="shot1.jpg" alt="An arrow puzzle board of bending blue and teal arrows" width="540" height="960" loading="lazy"></li>
-<li><img src="shot2.jpg" alt="A late board with about fifty interlocking arrows" width="540" height="960" loading="lazy"></li>
+<li><img src="shot1.jpg" alt="An arrow puzzle board of bending yellow, coral and cream arrows, one sliding off" width="540" height="960" loading="lazy"></li>
+<li><img src="shot2.jpg" alt="A board shaped like a fish, packed with fifty-six winding arrows" width="540" height="960" loading="lazy"></li>
 <li><img src="shot3.jpg" alt="Holding an arrow shows the cell that blocks its lane" width="540" height="960" loading="lazy"></li>
 <li><img src="shot4.jpg" alt="A cleared board printing a halftone picture" width="540" height="960" loading="lazy"></li>
 <li><img src="shot5.jpg" alt="The print album with the Coast and Forest editions" width="540" height="960" loading="lazy"></li>
-<li><img src="shot6.jpg" alt="The Daily Print, a new board every day" width="540" height="960" loading="lazy"></li>
-<li><img src="shot7.jpg" alt="An arrow board in the dark theme" width="540" height="960" loading="lazy"></li>
+<li><img src="shot6.jpg" alt="The Daily Print, a fresh board every day" width="540" height="960" loading="lazy"></li>
+<li><img src="shot7.jpg" alt="A picture-shaped board in its own set of colours: each board is printed in its own palette" width="540" height="960" loading="lazy"></li>
 </ul>
 
 <h2>At a glance</h2>
@@ -111,52 +247,70 @@ own body, which makes you look further ahead than a straight-arrow game does.</p
 <li><strong>Genre:</strong> arrow puzzle, logic puzzle, tap-away / unblock puzzle</li>
 <li><strong>Platform:</strong> Android phones and tablets</li>
 <li><strong>Offline:</strong> yes, everything works with no Wi-Fi</li>
-<li><strong>Boards:</strong> a Journey that grows from a few arrows to 13 × 19 grids with 50 or more, plus a Daily Print every day</li>
-<li><strong>Languages:</strong> English, Spanish, Japanese</li>
-<li><strong>Price:</strong> free with ads between some boards; Remove Ads is a one-time purchase</li>
+<li><strong>Boards:</strong> a Journey that grows from a few arrows to picture-shaped boards with 40 to 70, plus a Daily Print every day</li>
+<li><strong>Languages:</strong> English, Spanish, Portuguese, Indonesian, Japanese, Hindi, Arabic</li>
+<li><strong>Price:</strong> free; no ad before board ten, then ads after some cleared boards; Remove Ads is a one-time purchase</li>
 <li><strong>Account:</strong> none, progress stays on your phone</li>
 </ul>
 
 <h2>What makes it different</h2>
-<h3>Arrows that bend</h3>
-<p>Most arrow puzzles use straight pieces. In Slipway an arrow can turn corners, and when it leaves it follows its
-own body out, so a bent arrow can block two lanes at once.</p>
+<h3>Arrows that bend like snakes</h3>
+<p>An arrow can turn corners, and when it leaves it follows its own body out, so a bent arrow can block two lanes at
+once.</p>
+<h3>Boards shaped like pictures</h3>
+<p>From board 4 on, every board takes the shape of the print it presses, in its own colours. Later boards grow, the
+arrows get longer and fewer of them are free at the start.</p>
 <h3>A print for every clear</h3>
 <p>Each cleared board presses a two-colour riso print into your Print Album: a heron, a lighthouse, a fox, a teapot.
 Three editions of twelve prints to collect.</p>
 <h3>The Daily Print</h3>
-<p>A new daily arrow puzzle, the same for everyone. Keep a streak and share a card that shows the print but never the
-solution.</p>
+<p>A fresh daily arrow puzzle, the same for everyone. Keep a streak and share a card that shows the print but never the
+solution. No phone to hand? <a href="daily/">Play today's board in your browser</a>.</p>
 <h3>Peek before you tap</h3>
-<p>Hold an arrow to see its lane. A clear lane shows in blue; a blocked one shows exactly what is in the way.</p>
+<p>Hold an arrow to see its lane. A clear lane lights up; a blocked one shows exactly what is in the way.</p>
 <h3>Share a board code</h3>
-<p>Every board has a six-character code. Send it to a friend and see who clears it with fewer bumps.</p>
+<p>Every board has a seven-character code. Send it to a friend and see who clears it with fewer bumps.</p>
 
 <h2>Tips</h2>
-<p>Stuck on a big board? Read <a href="how-to-solve-arrow-puzzles/">how to solve arrow puzzles: seven tips that
-work on any board</a>.</p>
+<p>Stuck on a big board? Start with one of these:</p>
+<ul>
+<li><a href="how-to-solve-arrow-puzzles/">How to solve arrow puzzles</a>: the rules, how to spot a free arrow and a
+board cleared move by move</li>
+<li><a href="arrow-puzzle-tips/">Arrow puzzle tips</a>: strategy for hard boards and what to do when you are stuck</li>
+<li><a href="offline-puzzle-games/">Offline puzzle games</a>: what works without wifi, and a five-minute airplane-mode
+test</li>
+<li lang="es"><a href="juego-de-flechas/">Juego de flechas</a>: cómo resolver cada tablero, también sin internet</li>
+<li><a href="arrow-puzzle-games-compared/">Arrow puzzle games compared</a>: six arrow-escape games side by side, from
+their Google Play listings</li>
+</ul>
 
 <h2>Questions</h2>
 <dl>
 <dt>How do you play an arrow puzzle?</dt>
-<dd>Tap an arrow and it slides off the board in the direction it points, but only if nothing blocks its lane. Clear
-every arrow to finish the board. In Slipway some arrows bend around corners and slide out along their own body.</dd>
-<dt>Does Slipway work offline?</dt>
-<dd>Yes. Every board, the Daily Print and the album work with no Wi-Fi or mobile data, and there is no account.</dd>
+<dd>Tap an arrow and it slides off the board in the direction it points, but only if nothing blocks its lane. Clear every arrow to finish the board.</dd>
+<dt>What is a snake arrow puzzle?</dt>
+<dd>A tap-away arrow puzzle where arrows can bend around corners. When you tap one, its head leads and its body follows the same path out, so a bent arrow can block two lanes at once.</dd>
+<dt>Does Pressout work offline?</dt>
+<dd>Yes. Every board, the Daily Print and the album work with no Wi-Fi or mobile data. Ads and purchases need a connection; the game does not.</dd>
 <dt>Is every board solvable?</dt>
 <dd>Yes. Boards are built backwards from an empty grid, so every board has at least one order that clears it.</dd>
-<dt>Is Slipway free?</dt>
-<dd>Slipway is free to play with ads between some boards. Remove Ads is a one-time purchase, and the optional
-Slipway Pass subscription removes ads and adds unlimited hints.</dd>
+<dt>Does Pressout have ads?</dt>
+<dd>Yes, but no ad interrupts the first nine boards. After that an ad can follow a cleared board, never a retry, at least two and a half minutes apart and at most eight a day, and a banner shows on the Album tab. Remove Ads is a one-time purchase, and the optional yearly Pressout Pass also removes ads.</dd>
+<dt>How is Pressout different from other arrow puzzles?</dt>
+<dd>Each cleared board presses a two-colour riso print into an album of three editions, each board comes in its own colours, retries never cost anything and there are no energy timers. It also has screen-reader labels, left-handed tools and high-contrast inks.</dd>
 <dt>Is there a daily arrow puzzle?</dt>
-<dd>Yes. The Daily Print is a new board every day, the same one for everyone, with a streak to keep.</dd>
+<dd>Yes. The Daily Print is a fresh board every day, the same one for everyone, with a streak to keep. You can share a card that shows your print but never the solution.</dd>
+<dt>What happened to Slipway?</dt>
+<dd>Slipway was renamed Pressout in December 2026. It is the same game and the same Google Play listing (package com.infivlabs.slipway).</dd>
+<dt>Does Pressout need an account?</dt>
+<dd>No. Progress stays on your phone. The privacy policy covers what the ads, analytics and purchase services collect.</dd>
 </dl>
 </main>
 
 <footer>
-<a href="privacy/">Privacy policy</a> · <a href="terms/">Terms of use</a> ·
+<a href="privacy/">Privacy policy</a> · <a href="terms/">Terms of use</a> · <a href="press/">Press kit</a> ·
 Support: <a href="mailto:infivlabs@gmail.com">infivlabs@gmail.com</a>
-<p>Slipway is made by InfiV Labs. Google Play is a trademark of Google LLC.</p>
+<p>Pressout is made by InfiV Labs. Google Play is a trademark of Google LLC.</p>
 </footer>
 </body>
 </html>

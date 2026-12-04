@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="/apps/slipway/daily/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Arrow Puzzle: play today's Pressout board online</title>
+<meta name="description" content="Daily arrow puzzle, play in your browser: tap the snake arrows off today's Pressout board, the same Daily Print the Android app deals. Free, no account, nothing to install.">
+<link rel="canonical" href="https://infivlabs.github.io/apps/slipway/daily/">
+<link rel="icon" href="../icon.png">
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<meta name="theme-color" content="#F1EEE4">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InfiV Labs">
+<meta property="og:title" content="Pressout Daily Print: today's arrow puzzle">
+<meta property="og:description" content="One arrow puzzle a day, the same for everyone. Tap the snake arrows off the board in your browser, then keep going in the app.">
+<meta property="og:image" content="https://infivlabs.github.io/apps/slipway/feature.png">
+<meta property="og:url" content="https://infivlabs.github.io/apps/slipway/daily/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--paper:#F1EEE4;--ink:#1D1F26;--muted:#5A5850;--blue:#3255A4;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--paper:#17191E;--ink:#ECE7DA;--muted:#A7A398;--blue:#7D9BE0}}
+html,body{height:100%}
+body{margin:0;font-family:system-ui,sans-serif;line-height:1.6;color:var(--ink);background:var(--paper)}
+main{max-width:34rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.1;margin:0 0 .8rem}
+.status{color:var(--muted)}
+.button{display:inline-block;padding:.85rem 1.4rem;border-radius:6px;background:#FFC20E;color:#1D1F26;font-weight:700;text-decoration:none;box-shadow:3px 3px 0 #FF4F9A}
+a{color:var(--blue)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["VideoGame", "WebApplication"],
+  "@id": "https://infivlabs.github.io/apps/slipway/daily/#game",
+  "name": "Pressout Daily Print",
+  "url": "https://infivlabs.github.io/apps/slipway/daily/",
+  "description": "A daily arrow puzzle to play in the browser: tap an arrow and it slides off the board the way it points, bending like a snake along its own body, if its lane is clear. A blocked arrow bumps back and costs a drop of ink. One board a day, the same for everyone and the same as the Daily Print in the Pressout Android app.",
+  "image": "https://infivlabs.github.io/apps/slipway/feature.png",
+  "genre": ["Puzzle", "Logic puzzle", "Arrow puzzle"],
+  "applicationCategory": "GameApplication",
+  "applicationSubCategory": "Puzzle",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript and WebAssembly",
+  "gamePlatform": "Web browser",
+  "playMode": "SinglePlayer",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "isPartOf": {"@id": "https://infivlabs.github.io/apps/slipway/#game"},
+  "publisher": {"@type": "Organization", "@id": "https://infivlabs.github.io/#org", "name": "InfiV Labs", "url": "https://infivlabs.github.io/"}
+}
+</script>
+</head>
+<body>
+<main id="intro">
+<h1>Pressout Daily Print</h1>
+<p>Today's arrow puzzle, the same board for everyone. Tap an arrow and it slides off the board the way it points,
+bending like a snake along its own body, if its lane is clear. A blocked arrow bumps back and costs a drop of ink;
+you have three.</p>
+<p class="status">Setting today's board on the press…</p>
+<noscript><p>The board needs JavaScript. The same Daily Print is in the Pressout app.</p></noscript>
+<p><a class="button" href="https://play.google.com/store/apps/details?id=com.infivlabs.slipway&amp;referrer=utm_source%3Dweb_daily%26utm_campaign%3Ddaily">Get Pressout on Google Play</a></p>
+<p><a href="../">About Pressout</a> · <a href="../how-to-solve-arrow-puzzles/">How to solve arrow puzzles</a></p>
+</main>
+<script>
+window.addEventListener('flutter-first-frame', () => document.getElementById('intro')?.remove());
+</script>
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
