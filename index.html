@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InfiV Labs: small apps and party games</title>
-<meta name="theme-color" content="#ffe03a">
+<title>InfiV Labs: games and apps for Android and iPhone</title>
+<meta name="theme-color" content="#000000">
 <style>
-:root{--paper:#f5f5f1;--shelf:#e9e9e3;--ink:#0c0c0c;--muted:#56564f;--accent:#0c0c0c;--line:#cfcfc6;--hi:#ffe03a;
---display:"Avenir Next Condensed","Helvetica Neue Condensed","Roboto Condensed","Arial Narrow",sans-serif-condensed,system-ui,sans-serif;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--paper:#0d0d0c;--shelf:#1b1b19;--ink:#f0f0ea;--muted:#a3a39b;--accent:#f0f0ea;--line:#30302c}}
+:root{--paper:#fff;--shelf:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--accent:#0066cc;--line:#d2d2d7;
+--display:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--paper:#000;--shelf:#1d1d1f;--ink:#f5f5f7;--muted:#a1a1a6;--accent:#2997ff;--line:#2c2c2e}}
 body{font-family:system-ui,sans-serif;max-width:680px;margin:2rem auto;padding:0 1.25rem;line-height:1.55;color:var(--ink);background:var(--paper);overflow-wrap:break-word}
 a{overflow-wrap:anywhere}
-h1,h2,h3{font-family:var(--display);font-weight:800;font-stretch:condensed;line-height:1.08;letter-spacing:-.005em}a{color:var(--accent)}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.1;letter-spacing:-.022em}a{color:var(--accent)}
 .back a{color:var(--muted);text-decoration:none;display:inline-block;padding:.75rem 0}.back a::before{content:"← "}
 .icon{border-radius:22%;display:block}
 .lead{font-size:1.15rem;color:var(--muted)}
@@ -24,26 +24,26 @@ h1,h2,h3{font-family:var(--display);font-weight:800;font-stretch:condensed;line-
 html:has(.home){overflow-x:clip}
 section h2{font-size:1.5rem;margin:2.2rem 0 1rem}
 .fan{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 .5rem}
-.fan img{flex:none;height:clamp(260px,42vw,460px);width:auto;scroll-snap-align:start;border-radius:8px;border:1px solid var(--line)}
+.fan img{flex:none;height:clamp(260px,42vw,460px);width:auto;scroll-snap-align:start;border-radius:18px;box-shadow:0 12px 30px -12px rgb(0 0 0/.3)}
 .table{overflow-x:auto}.home table{border-collapse:collapse;width:100%;min-width:560px}
 .home th,.home td{text-align:left;padding:.55rem .75rem .55rem 0;border-bottom:1px solid var(--line);vertical-align:middle}
 .home th{font-size:.85rem;color:var(--muted)}
 @media (max-width:599px){.home table{min-width:0}.home thead{display:none}.home tbody tr{display:grid;grid-template-columns:40px 1fr auto;column-gap:.85rem;align-items:center;padding:.6rem 0;border-bottom:1px solid var(--line)}
 .home td{border:0;padding:0}.home td:first-child{grid-row:span 3}.home td:nth-child(2){grid-column:2/4;font-weight:600}.home td:nth-child(3){grid-column:2;color:var(--muted);font-size:.9rem}.home td:nth-child(4){grid-column:3;grid-row:2;justify-self:end}.home td:nth-child(5){grid-column:2/4}}.home td a{display:inline-block;padding:.75rem 0;margin-right:.6rem}.home td .icon{width:40px;height:40px}
-.doc{--card:#ffffff;--deep:#0c0c0c;--accent:var(--deep);max-width:1120px;margin:0 auto;padding:0 1.25rem 1rem}
-@media (prefers-color-scheme:dark){.doc{--card:#161615;--accent:var(--lift,#f0f0ea)}}
-.top{display:flex;align-items:center;flex-wrap:wrap;padding:.5rem 0;border-bottom:3px solid var(--ink);font-size:.95rem}
-.top a{padding:.7rem 0;text-decoration:none}.mark{font:800 1.3rem/1 var(--display);font-stretch:condensed;text-transform:uppercase;color:#0c0c0c!important;background:var(--hi);padding:.15rem .3rem!important}
+.doc{--card:#f5f5f7;--deep:#1d1d1f;--accent:var(--deep);max-width:1120px;margin:0 auto;padding:0 1.25rem 1rem}
+@media (prefers-color-scheme:dark){.doc{--card:#1d1d1f;--accent:var(--lift,#2997ff)}}
+.top{display:flex;align-items:center;flex-wrap:wrap;padding:.4rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.top a{padding:.7rem 0;text-decoration:none}.mark{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;color:var(--ink)!important}.mark::before{content:"∞";display:grid;place-items:center;width:26px;height:26px;border-radius:7px;background:var(--ink);color:var(--paper);font-weight:800}
 .trail{color:var(--muted)}.trail::before{content:"/";margin:0 .7rem;color:var(--line)}
-.doc .button{background:var(--deep);color:#fff;border-radius:3px;padding:.85rem 1.3rem}.doc .button:hover{background:var(--hi);color:#0c0c0c}
+.doc .button{background:var(--deep);color:#fff;border-radius:980px;padding:.85rem 1.4rem;transition:transform .2s}.doc .button:hover{transform:scale(1.04)}
 .doc .button:active{transform:scale(.97)}
 .hero-app{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:2.5rem 0 1rem;align-items:center}
-.hero-app h1{font-size:clamp(2.1rem,4.4vw,3.4rem);text-transform:uppercase;line-height:.95;margin:1rem 0 .7rem;max-width:18ch}
+.hero-app h1{font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.05;margin:1rem 0 .7rem;max-width:18ch}
 .hero-app .icon{width:88px;height:88px}
 .hero-app .lead{max-width:36rem;margin:0 0 1.4rem}
-.app-facts{display:flex;flex-wrap:wrap;margin:0 0 1.4rem;border-top:1px solid var(--ink)}
+.app-facts{display:flex;flex-wrap:wrap;margin:0 0 1.4rem}
 .app-facts div{padding:.55rem 1.1rem .55rem 0;margin-right:1.1rem;border-right:1px solid var(--line)}.app-facts div:last-child{border-right:0}
-.app-facts dt{font-size:.78rem;color:var(--muted)}.app-facts dd{margin:0;font:800 1.45rem/1.1 var(--display);font-stretch:condensed}
+.app-facts dt{font-size:.78rem;color:var(--muted)}.app-facts dd{margin:0;font:700 1.35rem/1.2 var(--display);letter-spacing:-.01em}
 .actions{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin:0}
 .stage{min-width:0}
 @media (min-width:860px){.hero-app{grid-template-columns:1.05fr 1fr;min-height:480px}}
@@ -77,18 +77,18 @@ section h2{font-size:1.5rem;margin:2.2rem 0 1rem}
 .toc ol{list-style:none;padding:0;margin:.7rem 0 0;border-left:2px solid var(--line)}
 .toc a{display:block;margin-left:-2px;padding:.35rem 0 .35rem 1rem;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-size:.93rem;line-height:1.4}
 .toc a:hover{color:var(--ink);border-left-color:var(--accent)}
-.get{display:grid;grid-template-columns:auto 1fr;gap:.2rem .9rem;align-items:center;padding:1.4rem;border-radius:4px;border:2px solid var(--ink);background:var(--card)}
+.get{display:grid;grid-template-columns:auto 1fr;gap:.2rem .9rem;align-items:center;padding:1.4rem;border-radius:22px;background:var(--card)}
 .get .icon{grid-row:span 2;width:58px;height:58px}
 .get b{font-family:var(--display);font-size:1.35rem;line-height:1.15}.get small{color:var(--muted)}
 .get p{grid-column:1/-1;margin:.8rem 0 1rem;color:var(--muted);font-size:.95rem;line-height:1.5}
 .get .button{grid-column:1/-1;text-align:center}
 .cards{margin:3.5rem 0 1rem}.cards h2{font-size:1.65rem;margin-bottom:1.1rem}
 .cards ul{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.cards a{display:flex;flex-direction:column;gap:.55rem;height:100%;box-sizing:border-box;padding:1.3rem 1.3rem 1.1rem;border-radius:4px;border:1px solid var(--line);
+.cards a{display:flex;flex-direction:column;gap:.55rem;height:100%;box-sizing:border-box;padding:1.3rem 1.3rem 1.1rem;border-radius:18px;border:1px solid var(--line);
 background:var(--card);color:var(--ink);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
 .cards b{font-family:var(--display);font-size:1.22rem;line-height:1.25}.cards span{color:var(--muted);font-size:.94rem;line-height:1.5}
 .cards i{margin-top:auto;padding-top:.4rem;font-style:normal;font-weight:700;font-size:.9rem;color:var(--accent)}
-@media (hover:hover){.cards a:hover{border-color:var(--ink);background:var(--hi);color:#0c0c0c}.cards a:hover span,.cards a:hover i{color:#0c0c0c}}
+@media (hover:hover){.cards a:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgb(0 0 0/.3)}}
 .foot{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin:4rem 0 1rem;padding-top:.6rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--muted)}
 .foot a{color:var(--muted);padding:.75rem 0;display:inline-block}
 .prose td:empty{height:2.3rem}
@@ -102,143 +102,194 @@ footer{margin:3rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line);colo
 @keyframes draw{from{transform:scaleX(0)}}
 @media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 </style>
-<meta name="description" content="Small apps and party games for Android and iPhone that need no account and work offline, ranked with live Google Play numbers.">
+<meta name="description" content="InfiV Labs makes party games, puzzles and everyday apps for Android and iPhone. No account needed, and they work offline.">
 <link rel="canonical" href="https://infivlabs.github.io/">
 <meta property="og:site_name" content="InfiV Labs">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://infivlabs.github.io/">
-<meta property="og:title" content="InfiV Labs: small apps and party games">
-<meta property="og:description" content="Small apps and party games for Android and iPhone that need no account and work offline, ranked with live Google Play numbers.">
+<meta property="og:title" content="InfiV Labs: games and apps for Android and iPhone">
+<meta property="og:description" content="InfiV Labs makes party games, puzzles and everyday apps for Android and iPhone. No account needed, and they work offline.">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://infivlabs.github.io/#org", "name": "InfiV Labs", "url": "https://infivlabs.github.io/", "email": "infivlabs@gmail.com"}, {"@type": "WebSite", "name": "InfiV Labs", "url": "https://infivlabs.github.io/", "publisher": {"@type": "Organization", "@id": "https://infivlabs.github.io/#org", "name": "InfiV Labs", "url": "https://infivlabs.github.io/", "email": "infivlabs@gmail.com"}}, {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://infivlabs.github.io/apps/fartchaos/"}, {"@type": "ListItem", "position": 2, "url": "https://infivlabs.github.io/apps/dustronauts/"}, {"@type": "ListItem", "position": 3, "url": "https://infivlabs.github.io/apps/sudokukoan/"}, {"@type": "ListItem", "position": 4, "url": "https://infivlabs.github.io/apps/cellwise/"}, {"@type": "ListItem", "position": 5, "url": "https://infivlabs.github.io/apps/leaftag/"}, {"@type": "ListItem", "position": 6, "url": "https://infivlabs.github.io/apps/quillmark/"}, {"@type": "ListItem", "position": 7, "url": "https://infivlabs.github.io/apps/unskein/"}, {"@type": "ListItem", "position": 8, "url": "https://infivlabs.github.io/apps/slipway/"}, {"@type": "ListItem", "position": 9, "url": "https://infivlabs.github.io/apps/pupstamp/"}, {"@type": "ListItem", "position": 10, "url": "https://infivlabs.github.io/apps/tithiwise/"}]}]}</script>
 <style>
-/* Home page: a printed weekly app chart. Paper, black ink, one highlighter yellow. */
-.chart-page{--hi:#ffe03a;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,3vw,2rem) 2rem;font-size:1.0625rem}
-.chart-page a{color:inherit}
-.chart-page h1,.chart-page h2{text-transform:uppercase;letter-spacing:-.005em}
-.mark-hi{background:var(--hi);color:#0c0c0c;padding:0 .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* Home page: a studio showcase in the manner of big app and game company sites. Each app brings its own colour
+   (site/brands.tsv) and its own Play art; the page around them stays black, white and grey. */
+.studio{--ink:#1d1d1f;--sub:#6e6e73;--light:#f5f5f7;--line:#d2d2d7;max-width:none;margin:0;padding:0;
+font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.47;-webkit-font-smoothing:antialiased}
+.studio h1,.studio h2,.studio h3{font-family:inherit;font-weight:700;letter-spacing:-.025em;line-height:1.07;font-stretch:normal;text-transform:none}
+.studio a{color:inherit;text-decoration:none}
+.studio img{display:block}
+.wrap{width:min(1200px,100% - 2*clamp(1rem,4vw,2.5rem));margin:0 auto}
 
-.mast{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.6rem;padding:1rem 0 .7rem;border-bottom:3px solid var(--ink)}
-.mast .brand{font:800 1.5rem/1 var(--display);font-stretch:condensed;text-transform:uppercase;text-decoration:none}
-.mast .issue{margin:0;color:var(--muted);font-size:.9rem}
-.mast nav{margin-left:auto;display:flex;gap:1.2rem;font-weight:700;font-size:.95rem}
-.mast nav a{text-decoration:none;padding:.6rem 0}
-.mast nav a:hover,.mast nav a:focus-visible{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgb(0 0 0/.8);backdrop-filter:saturate(1.8) blur(20px);-webkit-backdrop-filter:saturate(1.8) blur(20px);color:#f5f5f7}
+.bar .wrap{display:flex;align-items:center;gap:1.6rem;height:52px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;letter-spacing:-.01em}
+.logo i{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:#fff;color:#000;font:800 1.05rem/1 system-ui;font-style:normal}
+.bar nav{display:flex;gap:1.4rem;margin-left:auto;font-size:.88rem}
+.bar nav a{opacity:.82;padding:1rem 0}.bar nav a:hover{opacity:1}
+.bar .get{font-size:.82rem;font-weight:600;background:#f5f5f7;color:#000;border-radius:980px;padding:.38rem .9rem;white-space:nowrap}
+@media (max-width:640px){.bar nav{display:none}.bar .get{margin-left:auto}}
 
-.intro{display:grid;gap:1rem 3rem;padding:clamp(2rem,6vw,4.5rem) 0 clamp(1.5rem,4vw,3rem);border-bottom:1px solid var(--ink)}
-.intro h1{font-size:clamp(2.7rem,8.4vw,6.6rem);line-height:.92;margin:0;max-width:13ch}
-.intro .say{margin:0;max-width:34rem;font-size:1.15rem;line-height:1.5}
-.intro .tally{margin:0;font-size:1rem;color:var(--muted)}
-.intro .tally b{color:var(--ink);font:800 1.5rem/1 var(--display);font-stretch:condensed;margin-right:.2rem}
-@media (min-width:900px){.intro{grid-template-columns:1.35fr 1fr;align-items:end}.intro .say{align-self:end}}
+/* showcase */
+.show{position:relative;background:#000;color:#fff;overflow:hidden}
+.slides{display:grid}
+.slide{grid-area:1/1;padding:clamp(2.5rem,6vw,5rem) 0 clamp(9rem,12vw,10rem);
+background:linear-gradient(180deg,color-mix(in oklab,var(--c) 60%,#000) 0%,color-mix(in oklab,var(--c) 20%,#000) 100%);
+opacity:0;visibility:hidden;transition:opacity .7s ease,visibility 0s .7s}
+.slide.on{opacity:1;visibility:visible;transition:opacity .7s ease}
+.slide .wrap{display:grid;gap:3rem;align-items:center}
+@media (min-width:900px){.slide .wrap{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
+.slide .rank{display:flex;align-items:center;gap:.7rem;margin:0 0 1.1rem;font-weight:600;font-size:.95rem;color:rgb(255 255 255/.78)}
+.slide .rank img{width:48px;height:48px;border-radius:22%}
+.slide h2{font-size:clamp(2.8rem,6.5vw,5.4rem);margin:0 0 .8rem}
+.slide .line{font-size:clamp(1.1rem,1.8vw,1.35rem);margin:0 0 1.6rem;max-width:30rem;color:rgb(255 255 255/.86)}
+.nums{display:flex;flex-wrap:wrap;gap:1.2rem 2.4rem;margin:0 0 2rem;padding:0;list-style:none}
+.nums b{display:block;font-size:clamp(1.6rem,2.6vw,2.1rem);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.nums span{font-size:.85rem;color:rgb(255 255 255/.65)}
+.ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin:0}
+.pill{display:inline-flex;align-items:center;gap:.5rem;border-radius:980px;padding:.8rem 1.35rem;font-weight:600;font-size:1rem;background:#fff;color:#000!important;transition:transform .2s ease,background .2s;white-space:nowrap}
+.pill:hover{transform:scale(1.04)}
+.pill.ghost{background:rgb(255 255 255/.14);color:#fff!important}
+.pill.ghost:hover{background:rgb(255 255 255/.24)}
+.pill.dark{background:#1d1d1f;color:#fff!important;font-size:1.1rem;padding:1rem 1.7rem}
+.pill.sm{padding:.4rem .95rem;font-size:.85rem}
+.art{position:relative;margin-bottom:6%}
+.art .banner{width:100%;height:auto;border-radius:22px;box-shadow:0 30px 80px -20px rgb(0 0 0/.7)}
+.art .phone{position:absolute;right:5%;bottom:-16%;width:22%;height:auto;border-radius:16px;border:3px solid #111;box-shadow:0 24px 50px -10px rgb(0 0 0/.75)}
+.art .wide{position:absolute;right:-1%;bottom:-20%;width:44%;height:auto;border-radius:12px;border:3px solid #111;box-shadow:0 24px 50px -10px rgb(0 0 0/.75)}
+.tabs{position:absolute;left:0;right:0;bottom:1.4rem;z-index:2}
+.tabs .wrap{display:flex;gap:.6rem;overflow-x:auto;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{flex:1 0 160px;display:grid;grid-template-columns:32px 1fr;gap:.1rem .6rem;align-items:center;text-align:left;padding:.7rem .8rem;border:0;border-radius:14px;
+background:rgb(255 255 255/.08);color:rgb(255 255 255/.7);font:600 .88rem/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;transition:background .2s}
+.tab:hover{background:rgb(255 255 255/.14)}
+.tab img{width:32px;height:32px;border-radius:22%;grid-row:span 2}
+.tab small{font-weight:500;font-size:.75rem;opacity:.7}
+.tab[aria-selected=true]{background:rgb(255 255 255/.2);color:#fff}
+.tab .prog{grid-column:1/-1;height:3px;border-radius:3px;background:rgb(255 255 255/.18);overflow:hidden;margin-top:.5rem}
+.tab .prog i{display:block;height:100%;width:0;background:#fff}
+.js .tab[aria-selected=true] .prog i{animation:fill 7s linear forwards}
+.show.paused .tab .prog i{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
 
-.no1{display:grid;gap:1.5rem 2.5rem;padding:clamp(1.5rem,4vw,3rem) 0;border-bottom:3px solid var(--ink)}
-.no1-pos{margin:0;font:800 clamp(7rem,22vw,15rem)/.78 var(--display);font-stretch:condensed;letter-spacing:-.04em}
-.no1-pos span{display:block;font-size:.16em;letter-spacing:0;line-height:1.1;text-transform:uppercase}
-.no1 h2{display:flex;align-items:center;gap:.9rem;margin:0 0 .6rem;font-size:clamp(2.2rem,5vw,3.6rem);line-height:.95}
-.no1 h2 img{width:72px;height:72px;flex:none}
-.no1 h2 a{text-decoration:none}.no1 h2 a:hover{background:var(--hi);color:#0c0c0c}
-.no1 .tag{margin:0 0 1.2rem;font-size:1.15rem;max-width:30rem}
-.no1 .reel{grid-column:1/-1}
-@media (min-width:900px){.no1{grid-template-columns:auto 1fr;align-items:end}}
+/* numbers band */
+.band{background:#000;color:#f5f5f7;border-top:1px solid #1d1d1f;padding:clamp(2.5rem,5vw,4rem) 0}
+.band ul{list-style:none;margin:0;padding:0;display:grid;gap:2rem 1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(42%,220px),1fr))}
+.band b{display:block;font-size:clamp(2.6rem,5vw,3.8rem);font-weight:700;letter-spacing:-.03em;line-height:1;color:#fff}
+.band span{display:block;margin-top:.5rem;color:#a1a1a6;max-width:16rem}
 
-.facts{display:flex;flex-wrap:wrap;gap:0;margin:0 0 1.4rem;border-top:1px solid var(--ink)}
-.facts div{padding:.55rem 1.2rem .55rem 0;margin-right:1.2rem;border-right:1px solid var(--line)}
-.facts div:last-child{border-right:0}
-.facts dt{font-size:.78rem;color:var(--muted)}
-.facts dd{margin:0;font:800 1.5rem/1.1 var(--display);font-stretch:condensed}
+/* sections */
+.sec{padding:clamp(3.5rem,8vw,6.5rem) 0}
+.sec.dark{background:#000;color:#f5f5f7}
+.sec.grey{background:var(--light)}
+.sec header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem 2rem;margin-bottom:clamp(1.8rem,4vw,2.8rem)}
+.sec h2{font-size:clamp(2.4rem,5.5vw,4rem);margin:0}
+.sec header p{margin:0;max-width:30rem;font-size:1.1rem;color:var(--sub)}
+.sec.dark header p{color:#a1a1a6}
 
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin:0}
-.btn{display:inline-block;padding:.8rem 1.15rem;background:var(--ink);color:var(--paper)!important;text-decoration:none;font-weight:700;border-radius:3px}
-.btn.alt{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 2px var(--ink)}
-.btn:hover,.btn:focus-visible{background:var(--hi);color:#0c0c0c!important;box-shadow:inset 0 0 0 2px #0c0c0c}
-.acts .more-link{font-weight:700;padding:.6rem 0}
+/* game tiles */
+.games{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+@media (min-width:900px){.games{grid-template-columns:repeat(12,1fr)}.games li{grid-column:span 3}.games li.big{grid-column:span 6}}
+@media (min-width:600px) and (max-width:899px){.games{grid-template-columns:1fr 1fr}.games li.big{grid-column:1/-1}}
+.studio .tile{display:block;height:100%;border-radius:24px;overflow:hidden;background:#1d1d1f;color:#fff;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.pic{overflow:hidden;aspect-ratio:1024/500;background:var(--c,#333)}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tile:hover,.card:hover{transform:translateY(-6px)}.tile:hover .pic img,.card:hover .pic img{transform:scale(1.05)}
+.meta{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.9rem;align-items:center;padding:1rem 1.1rem 1.1rem}
+.meta>img{width:52px;height:52px;border-radius:22%}
+.meta b{display:block;font-size:1.12rem;letter-spacing:-.01em;line-height:1.2;color:var(--ink)}
+.studio .tile .meta b{color:#fff}
+.meta div>span{display:block;font-size:.85rem;color:#a1a1a6}
+.stars{color:#ffb800}
 
-.reel{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem;scrollbar-width:thin}
-.reel img{flex:none;height:clamp(180px,30vw,300px);width:auto;scroll-snap-align:start;border-radius:6px;border:1px solid var(--line)}
+/* app cards */
+.apps{list-style:none;margin:0;padding:0;display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.card{display:flex;flex-direction:column;height:100%;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 2px 12px rgb(0 0 0/.06);
+transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card:hover{box-shadow:0 20px 50px -12px rgb(0 0 0/.22)}
+.card .pic{position:relative}
+.card .say{padding:1.1rem 1.2rem 0;margin:0;color:var(--sub);font-size:.95rem}
+.card .meta{margin-top:auto}
+.card .meta div>span{color:var(--sub)}
+.card .meta .pill{background:var(--light);color:#0066cc!important}
+.badge{position:absolute;top:.9rem;left:.9rem;border-radius:980px;padding:.3rem .75rem;font-size:.78rem;font-weight:700;background:rgb(255 255 255/.94);color:#1d1d1f}
 
-.chart{padding:clamp(1.5rem,4vw,3rem) 0}
-.chart>header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;margin-bottom:.8rem}
-.chart h2,.under h2{font-size:clamp(2rem,5vw,3.2rem);margin:0;line-height:1}
-.chart>header p{margin:0;color:var(--muted);max-width:30rem}
-.rows{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
-.rows>li{border-bottom:1px solid var(--ink)}
-.rows>li.cut{border-bottom-width:3px}
-.colnames{display:none}
-.row{display:grid;grid-template-columns:3.2rem 52px minmax(0,1fr) 1.4rem;grid-template-areas:"pos icon name caret" "pos icon facts caret";
-column-gap:1rem;align-items:center;padding:.8rem .4rem;cursor:pointer;list-style:none;
-background:linear-gradient(var(--hi),var(--hi)) no-repeat 0 0/0 100%;transition:background-size .35s cubic-bezier(.3,.7,.2,1)}
-.row::-webkit-details-marker{display:none}
-.row:hover,.row:focus-visible,details[open]>.row{background-size:100% 100%;color:#0c0c0c;outline:none}
-.row:hover .muted,.row:focus-visible .muted,details[open]>.row .muted{color:#3a3a35}
-.row .pos{grid-area:pos;font:800 2.4rem/1 var(--display);font-stretch:condensed;text-align:right;font-variant-numeric:tabular-nums}
-.row .icon{grid-area:icon;width:52px;height:52px}
-.row .name{grid-area:name;min-width:0}
-.row .name b{display:block;font:800 1.45rem/1.05 var(--display);font-stretch:condensed;overflow-wrap:anywhere}
-.row .muted{color:var(--muted);font-size:.9rem}
-.row .cols{grid-area:facts;display:flex;flex-wrap:wrap;gap:.1rem .9rem;font-size:.9rem}
-.row .cols span{white-space:nowrap}
-.row .cols .st{white-space:normal;line-height:1.2}
-.row .cols .k{color:inherit;opacity:.7}
-.row .caret{grid-area:caret;font-weight:800;font-size:1.3rem;transition:rotate .2s}
-details[open]>.row .caret{rotate:45deg}
-@media (min-width:860px){
-.colnames{display:grid;grid-template-columns:3.2rem 52px minmax(0,1fr) 6.5rem 5.5rem 7.5rem 7rem 1.4rem;column-gap:1rem;padding:.45rem .4rem;font-size:.78rem;color:var(--muted)}
-.colnames span:first-child{text-align:right}
-.row{grid-template-columns:3.2rem 52px minmax(0,1fr) 6.5rem 5.5rem 7.5rem 7rem 1.4rem;grid-template-areas:"pos icon name dl rt st up caret"}
-.row .cols{display:contents;font-size:1rem}
-.row .cols .k{display:none}
-.row .cols .dl{grid-area:dl}.row .cols .rt{grid-area:rt}.row .cols .st{grid-area:st}.row .cols .up{grid-area:up}
-.row .cols .dl,.row .cols .rt{font:800 1.35rem/1 var(--display);font-stretch:condensed}}
-.open{display:grid;gap:1.2rem 2rem;padding:1.2rem .4rem 1.6rem}
-.open .tag{margin:0 0 1rem;font-size:1.1rem;max-width:32rem}
-@media (min-width:860px){.open{grid-template-columns:minmax(0,22rem) minmax(0,1fr);padding-left:calc(3.2rem + 52px + 2rem)}}
+/* contact + footer */
+.hello{text-align:center}
+.hello h2{font-size:clamp(2.6rem,6vw,4.6rem);margin:0 0 1rem}
+.hello p{margin:0 auto 2rem;max-width:34rem;font-size:1.15rem;color:var(--sub)}
+.foot{background:var(--light);color:var(--sub);font-size:.8rem;padding:2.2rem 0 2.6rem;border-top:1px solid var(--line)}
+.foot .cols{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));padding-bottom:1.6rem;border-bottom:1px solid var(--line);margin-bottom:1rem}
+.foot b{display:block;color:var(--ink);font-weight:600;margin-bottom:.5rem}
+.foot ul{list-style:none;margin:0;padding:0}.foot li{margin:.4rem 0}
+.foot a:hover{text-decoration:underline}
+.foot p{margin:0}
 
-.under{padding:clamp(1.5rem,4vw,2.5rem) 0;border-top:3px solid var(--ink)}
-.under>p{margin:.4rem 0 1.2rem;color:var(--muted)}
-.under ul{list-style:none;margin:0;padding:0;display:grid;gap:0 2rem;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
-.under li a{display:grid;grid-template-columns:44px 1fr;gap:.2rem .9rem;align-items:center;padding:.9rem 0;border-bottom:1px solid var(--line);text-decoration:none}
-.under li img{grid-row:span 2;width:44px;height:44px}
-.under li b{font:800 1.25rem/1.1 var(--display);font-stretch:condensed}
-.under li span{color:var(--muted);font-size:.92rem}
-.under li a:hover b{text-decoration:underline;text-decoration-thickness:2px}
+/* reveal on scroll (only when the script runs) */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
 
-.sign{display:grid;gap:1rem;padding:clamp(2rem,5vw,3.5rem) 0 1rem;border-top:3px solid var(--ink)}
-.sign p{margin:0;color:var(--muted)}
-.sign .mail{font:800 clamp(1.8rem,6vw,4rem)/1 var(--display);font-stretch:condensed;text-decoration:none;overflow-wrap:anywhere}
-.sign .mail:hover{background:var(--hi);color:#0c0c0c}
-.sign nav{display:flex;flex-wrap:wrap;gap:0 1.4rem;font-size:.92rem}
-.sign nav a{color:var(--muted);padding:.6rem 0}
-
-@media (prefers-color-scheme:dark){.chart-page .icon{outline:1px solid #ffffff1a}}
-@media (prefers-reduced-motion:reduce){.row{transition:none}}
-@media (max-width:859px){
-.row .cols .st,.row .cols .up{display:none}
-.row .cols{font-size:.88rem}
-.no1-pos{display:flex;align-items:flex-end;gap:.4rem;font-size:6.5rem}
-.no1-pos span{font-size:1.1rem;padding-bottom:.6rem}}
+@media (prefers-color-scheme:dark){
+.studio{background:#000;color:#f5f5f7;--ink:#f5f5f7;--sub:#a1a1a6;--light:#101011;--line:#2c2c2e}
+.card{background:#1d1d1f;box-shadow:none}.badge{background:rgb(0 0 0/.75);color:#fff}
+.card .meta .pill{background:#2c2c2e;color:#fff!important}.pill.dark{background:#f5f5f7;color:#000!important}}
+@media (prefers-reduced-motion:reduce){.studio *{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
-<body class="chart-page">
-<header class="mast">
-<a class="brand" href="/"><span class="mark-hi">InfiV Labs</span></a>
-<p class="issue">The app chart, checked 6 Dec 2026</p>
-<nav aria-label="Sections"><a href="#chart">Chart</a><a href="#next">Coming up</a><a href="#contact">Contact</a></nav>
+<body class="studio">
+<header class="bar">
+<div class="wrap">
+<a class="logo" href="/"><i>∞</i>InfiV Labs</a>
+<nav aria-label="Sections"><a href="#games">Games</a><a href="#apps">Apps</a><a href="#soon">Coming soon</a><a href="#hello">Contact</a></nav>
+<a class="get" href="https://play.google.com/store/apps/developer?id=InfiV+Labs">All on Google Play</a>
+</div>
 </header>
-<section class="intro">
-<h1>Small apps and party games</h1>
-<p class="say">We make apps for Android and iPhone that need no account and keep working offline. Everything we have out is below, best first, with the numbers straight from Google Play.</p>
-<p class="tally"><b>8</b> live on Google Play · <b>4</b> also on the App Store · <b>2</b> on the way</p>
+<main>
+<section class="show" aria-roledescription="carousel" aria-label="Our top apps and games"><div class="slides"><article class="slide on" style="--c:#7B3FE4" aria-roledescription="slide" aria-label="1 of 5"><div class="wrap"><div><p class="rank"><img src="apps/fartchaos/icon.png" alt="" width="48" height="48">No. 1 on our chart</p><h2>Fart Chaos</h2><p class="line">Silly party boat racing powered by toots! Play offline or with friends on Wi-Fi.</p><ul class="nums"><li><b>100+</b><span>downloads on Google Play</span></li><li><b>4.5 ★</b><span>average rating</span></li><li><b>Racing</b><span>genre</span></li></ul><p class="ctas"><a class="pill" href="/go/fartchaos/?s=home">Get it on Google Play</a><a class="pill ghost" href="apps/fartchaos/">Learn more</a></p></div><div class="art"><img class="banner" src="apps/fartchaos/feature.png" alt="" width="1024" height="500"><img class="wide" src="apps/fartchaos/shot1.jpg" alt="Fart Chaos screenshot" width="1920" height="1080"></div></div></article><article class="slide" style="--c:#2B3A8C" aria-roledescription="slide" aria-label="2 of 5"><div class="wrap"><div><p class="rank"><img src="apps/dustronauts/icon.png" alt="" width="48" height="48">No. 2 on our chart</p><h2>Dustronauts</h2><p class="line">Sweep the Moon clean with a tiny duster, then robots, rides and a whole base.</p><ul class="nums"><li><b>10+</b><span>downloads on Google Play</span></li><li><b>4.3 ★</b><span>average rating</span></li><li><b>Simulation</b><span>genre</span></li></ul><p class="ctas"><a class="pill" href="/go/dustronauts/?s=home">Get it on Google Play</a><a class="pill ghost" href="apps/dustronauts/">Learn more</a></p></div><div class="art"><img class="banner" src="apps/dustronauts/feature.png" alt="" width="1024" height="500" loading=lazy><img class="wide" src="apps/dustronauts/shot1.jpg" alt="Dustronauts screenshot" width="1920" height="1080"></div></div></article><article class="slide" style="--c:#C2461F" aria-roledescription="slide" aria-label="3 of 5"><div class="wrap"><div><p class="rank"><img src="apps/sudokukoan/icon.png" alt="" width="48" height="48">No. 3 on our chart</p><h2>Sudoku Koan</h2><p class="line">Calm daily sudoku. Hints teach the technique, 12 lessons, large print, offline.</p><ul class="nums"><li><b>10+</b><span>downloads on Google Play</span></li><li><b>4.4 ★</b><span>average rating</span></li><li><b>Puzzle</b><span>genre</span></li></ul><p class="ctas"><a class="pill" href="/go/sudokukoan/?s=home">Get it on Google Play</a><a class="pill ghost" href="https://apps.apple.com/app/id6828798830">App Store</a><a class="pill ghost" href="apps/sudokukoan/">Learn more</a></p></div><div class="art"><img class="banner" src="apps/sudokukoan/feature.png" alt="" width="1024" height="500" loading=lazy><img class="phone" src="apps/sudokukoan/shot1.jpg" alt="Sudoku Koan screenshot" width="1080" height="1920"></div></div></article><article class="slide" style="--c:#D64B2E" aria-roledescription="slide" aria-label="4 of 5"><div class="wrap"><div><p class="rank"><img src="apps/cellwise/icon.png" alt="" width="48" height="48">No. 4 on our chart</p><h2>Cellwise</h2><p class="line">Picture cross logic puzzles solved without guessing. Color, classic, offline.</p><ul class="nums"><li><b>10+</b><span>downloads on Google Play</span></li><li><b>4.6 ★</b><span>average rating</span></li><li><b>Puzzle</b><span>genre</span></li></ul><p class="ctas"><a class="pill" href="/go/cellwise/?s=home">Get it on Google Play</a><a class="pill ghost" href="https://apps.apple.com/app/id6829440431">App Store</a><a class="pill ghost" href="apps/cellwise/">Learn more</a></p></div><div class="art"><img class="banner" src="apps/cellwise/feature.png" alt="" width="1024" height="500" loading=lazy><img class="phone" src="apps/cellwise/shot1.jpg" alt="Cellwise – Nonogram screenshot" width="1080" height="1920"></div></div></article><article class="slide" style="--c:#2E7D4F" aria-roledescription="slide" aria-label="5 of 5"><div class="wrap"><div><p class="rank"><img src="apps/leaftag/icon.png" alt="" width="48" height="48">No. 5 on our chart</p><h2>Leaftag</h2><p class="line">Plant watering reminder that learns from your soil checks, plus a light meter.</p><ul class="nums"><li><b>10+</b><span>downloads on Google Play</span></li><li><b>4.6 ★</b><span>average rating</span></li><li><b>House &amp; Home</b><span>genre</span></li></ul><p class="ctas"><a class="pill" href="/go/leaftag/?s=home">Get it on Google Play</a><a class="pill ghost" href="https://apps.apple.com/app/id6829852900">App Store</a><a class="pill ghost" href="apps/leaftag/">Learn more</a></p></div><div class="art"><img class="banner" src="apps/leaftag/feature.png" alt="" width="1024" height="500" loading=lazy><img class="phone" src="apps/leaftag/shot1.png" alt="Leaftag screenshot" width="1080" height="1920"></div></div></article></div><div class="tabs"><div class="wrap" role="tablist" aria-label="Choose an app"><button class="tab" role="tab" aria-selected="true"><img src="apps/fartchaos/icon.png" alt="" width="32" height="32"><span>Fart Chaos</span><small>No. 1</small><span class="prog"><i></i></span></button><button class="tab" role="tab" aria-selected="false"><img src="apps/dustronauts/icon.png" alt="" width="32" height="32"><span>Dustronauts</span><small>No. 2</small><span class="prog"><i></i></span></button><button class="tab" role="tab" aria-selected="false"><img src="apps/sudokukoan/icon.png" alt="" width="32" height="32"><span>Sudoku Koan</span><small>No. 3</small><span class="prog"><i></i></span></button><button class="tab" role="tab" aria-selected="false"><img src="apps/cellwise/icon.png" alt="" width="32" height="32"><span>Cellwise</span><small>No. 4</small><span class="prog"><i></i></span></button><button class="tab" role="tab" aria-selected="false"><img src="apps/leaftag/icon.png" alt="" width="32" height="32"><span>Leaftag</span><small>No. 5</small><span class="prog"><i></i></span></button></div></div></section>
+<section class="band"><div class="wrap"><ul><li class="rv"><b>8</b><span>apps and games live on Google Play</span></li><li class="rv"><b>4</b><span>of them on the iPhone App Store too</span></li><li class="rv"><b>100+</b><span>downloads for Fart Chaos, our most played</span></li><li class="rv"><b>4.4 ★</b><span>average rating across our apps</span></li></ul></div></section>
+<section class="sec dark" id="games"><div class="wrap"><header class="rv"><h2>Games</h2><p>Party racing, a cosy Moon sweeper and puzzles that never need a guess. Free to play, and they all work offline.</p></header><ul class="games"><li class="rv big"><a class="tile" href="apps/fartchaos/" style="--c:#7B3FE4"><div class="pic"><img src="apps/fartchaos/feature.png" alt="" width="1024" height="500" loading="lazy"></div><div class="meta"><img src="apps/fartchaos/icon.png" alt="" width="52" height="52"><div><b>Fart Chaos</b><span>Racing · <span class="stars">★</span> 4.5 · 100+ downloads</span></div><span class="pill sm">Get</span></div></a></li><li class="rv big"><a class="tile" href="apps/dustronauts/" style="--c:#2B3A8C"><div class="pic"><img src="apps/dustronauts/feature.png" alt="" width="1024" height="500" loading="lazy"></div><div class="meta"><img src="apps/dustronauts/icon.png" alt="" width="52" height="52"><div><b>Dustronauts</b><span>Simulation · <span class="stars">★</span> 4.3 · 10+ downloads</span></div><span class="pill sm">Get</span></div></a></li><li class="rv"><a class="tile" href="apps/sudokukoan/" style="--c:#C2461F"><div class="pic"><img src="apps/sudokukoan/feature.png" alt="" width="1024" height="500" loading="lazy"></div><div class="meta"><img src="apps/sudokukoan/icon.png" alt="" width="52" height="52"><div><b>Sudoku Koan</b><span>Puzzle · <span class="stars">★</span> 4.4 · 10+ downloads</span></div><span class="pill sm">Get</span></div></a></li><li class="rv"><a class="tile" href="apps/cellwise/" style="--c:#D64B2E"><div class="pic"><img src="apps/cellwise/feature.png" alt="" width="1024" height="500" loading="lazy"></div><div class="meta"><img src="apps/cellwise/icon.png" alt="" width="52" height="52"><div><b>Cellwise</b><span>Puzzle · <span class="stars">★</span> 4.6 · 10+ downloads</span></div><span class="pill sm">Get</span></div></a></li><li class="rv"><a class="tile" href="apps/unskein/" style="--c:#C42847"><div class="pic"><img src="apps/unskein/feature.png" alt="" width="1024" height="500" loading="lazy"></div><div class="meta"><img src="apps/unskein/icon.png" alt="" width="52" height="52"><div><b>Unskein</b><span>Puzzle · 10+ downloads</span></div><span class="pill sm">Get</span></div></a></li><li class="rv"><a class="tile" href="apps/slipway/" style="--c:#FF4F9A"><div class="pic"><img src="apps/slipway/feature.png" alt="" width="1024" height="500" loading="lazy"></div><div class="meta"><img src="apps/slipway/icon.png" alt="" width="52" height="52"><div><b>Pressout</b><span>Puzzle · <span class="stars">★</span> 4.1 · 5+ downloads</span></div><span class="pill sm">Get</span></div></a></li></ul></div></section>
+<section class="sec grey" id="apps"><div class="wrap"><header class="rv"><h2>Apps</h2><p>Everyday tools that do one job well. No account to make, and your data stays on your phone.</p></header><ul class="apps"><li class="rv"><a class="card" href="apps/leaftag/" style="--c:#2E7D4F"><div class="pic"><img src="apps/leaftag/feature.png" alt="" width="1024" height="500" loading="lazy"></div><p class="say">Plant watering reminder that learns from your soil checks, plus a light meter.</p><div class="meta"><img src="apps/leaftag/icon.png" alt="" width="52" height="52"><div><b>Leaftag</b><span>House &amp; Home · <span class="stars">★</span> 4.6 · 10+ downloads</span></div><span class="pill sm">Get</span></div></a></li><li class="rv"><a class="card" href="apps/quillmark/" style="--c:#C9A15E"><div class="pic"><img src="apps/quillmark/feature.png" alt="" width="1024" height="500" loading="lazy"></div><p class="say">Sign PDF documents offline: e-signature, initials &amp; company stamp. No account.</p><div class="meta"><img src="apps/quillmark/icon.png" alt="" width="52" height="52"><div><b>Sign PDF &amp; Stamp</b><span>Productivity · 10+ downloads</span></div><span class="pill sm">Get</span></div></a></li></ul></div></section>
+<section class="sec" id="soon"><div class="wrap"><header class="rv"><h2>Coming soon</h2><p>Finishing their tests before they open to everyone on Google Play.</p></header><ul class="apps"><li class="rv"><a class="card" href="apps/pupstamp/" style="--c:#1653BE"><div class="pic"><span class="badge">In review at Google Play</span><img src="apps/pupstamp/feature.png" alt="" width="1024" height="500" loading="lazy"></div><p class="say">Puppy training with a dog clicker, 5-minute card lessons and a 21-day plan</p><div class="meta"><img src="apps/pupstamp/icon.png" alt="" width="52" height="52"><div><b>Pupstamp</b><span>Not out yet</span></div><span class="pill sm">Soon</span></div></a></li><li class="rv"><a class="card" href="apps/tithiwise/" style="--c:#B82234"><div class="pic"><span class="badge">In closed testing</span><img src="apps/tithiwise/feature.png" alt="" width="1024" height="500" loading="lazy"></div><p class="say">Tithi, choghadiya and festival dates for your own city and sunrise, offline</p><div class="meta"><img src="apps/tithiwise/icon.png" alt="" width="52" height="52"><div><b>Tithiwise</b><span>Not out yet</span></div><span class="pill sm">Soon</span></div></a></li></ul></div></section>
+<section class="sec hello" id="hello">
+<div class="wrap rv">
+<h2>Say hello.</h2>
+<p>Found a bug, have an idea, or just like one of our apps? We read every message.</p>
+<a class="pill dark" href="mailto:infivlabs@gmail.com">infivlabs@gmail.com</a>
+</div>
 </section>
-<section class="no1" aria-labelledby="no1"><p class="no1-pos"><span>Number</span>1</p><div><h2 id="no1"><img class="icon" src="apps/fartchaos/icon.png" alt="" width="72" height="72"><a href="apps/fartchaos/">Fart Chaos</a></h2><p class="tag">Silly party boat racing powered by toots! Play offline or with friends on Wi-Fi.</p><dl class="facts"><div><dt>Downloads</dt><dd>100+</dd></div><div><dt>Rating</dt><dd>4.5</dd></div><div><dt>Genre</dt><dd>Racing</dd></div><div><dt>Updated</dt><dd>3 Dec 2026</dd></div></dl><p class="acts"><a class="btn" href="/go/fartchaos/?s=chart">Google Play</a><a class="more-link" href="apps/fartchaos/">About the app</a></p></div><div class="reel"><img src="apps/fartchaos/shot1.jpg" alt="Fart Chaos screenshot 1" width="1920" height="1080" loading="lazy"><img src="apps/fartchaos/shot2.jpg" alt="Fart Chaos screenshot 2" width="1920" height="1080" loading="lazy"><img src="apps/fartchaos/shot3.jpg" alt="Fart Chaos screenshot 3" width="1920" height="1080" loading="lazy"><img src="apps/fartchaos/shot4.jpg" alt="Fart Chaos screenshot 4" width="1920" height="1080" loading="lazy"><img src="apps/fartchaos/shot5.jpg" alt="Fart Chaos screenshot 5" width="1920" height="1080" loading="lazy"><img src="apps/fartchaos/shot6.jpg" alt="Fart Chaos screenshot 6" width="1920" height="1080" loading="lazy"></div></section>
-<section class="chart" id="chart"><header><h2>The chart</h2><p>Every app and game we have on Google Play. Tap a row for screenshots and store links.</p></header><div class="colnames" aria-hidden="true"><span>No.</span><span></span><span>App</span><span>Downloads</span><span>Rating</span><span>Stores</span><span>Updated</span></div><ol class="rows"><li><details><summary class="row"><span class="pos">2</span><img class="icon" src="apps/dustronauts/icon.png" alt="" width="52" height="52"><span class="name"><b>Dustronauts</b><span class="muted">Simulation</span></span><span class="cols"><span class="dl">10+<span class="k"> downloads</span></span><span class="rt">4.3<span class="k"> rating</span></span><span class="st">Google Play</span><span class="up muted">4 Dec 2026</span></span><span class="caret" aria-hidden="true">+</span></summary><div class="open"><div><p class="tag">Sweep the Moon clean with a tiny duster, then robots, rides and a whole base.</p><p class="acts"><a class="btn" href="/go/dustronauts/?s=chart">Google Play</a><a class="more-link" href="apps/dustronauts/">About the app</a></p></div><div class="reel"><img src="apps/dustronauts/shot1.jpg" alt="Dustronauts screenshot 1" width="1920" height="1080" loading="lazy"><img src="apps/dustronauts/shot2.jpg" alt="Dustronauts screenshot 2" width="1920" height="1080" loading="lazy"><img src="apps/dustronauts/shot3.jpg" alt="Dustronauts screenshot 3" width="1920" height="1080" loading="lazy"></div></div></details></li><li><details><summary class="row"><span class="pos">3</span><img class="icon" src="apps/sudokukoan/icon.png" alt="" width="52" height="52"><span class="name"><b>Sudoku Koan</b><span class="muted">Puzzle</span></span><span class="cols"><span class="dl">10+<span class="k"> downloads</span></span><span class="rt">4.4<span class="k"> rating</span></span><span class="st">Google Play<br>App Store</span><span class="up muted">18 Nov 2026</span></span><span class="caret" aria-hidden="true">+</span></summary><div class="open"><div><p class="tag">Calm daily sudoku. Hints teach the technique, 12 lessons, large print, offline.</p><p class="acts"><a class="btn" href="/go/sudokukoan/?s=chart">Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6828798830">App Store</a><a class="more-link" href="apps/sudokukoan/">About the app</a></p></div><div class="reel"><img src="apps/sudokukoan/shot1.jpg" alt="Sudoku Koan screenshot 1" width="1080" height="1920" loading="lazy"><img src="apps/sudokukoan/shot2.jpg" alt="Sudoku Koan screenshot 2" width="1080" height="1920" loading="lazy"><img src="apps/sudokukoan/shot3.jpg" alt="Sudoku Koan screenshot 3" width="1080" height="1920" loading="lazy"></div></div></details></li><li><details><summary class="row"><span class="pos">4</span><img class="icon" src="apps/cellwise/icon.png" alt="" width="52" height="52"><span class="name"><b>Cellwise – Nonogram</b><span class="muted">Puzzle</span></span><span class="cols"><span class="dl">10+<span class="k"> downloads</span></span><span class="rt">4.6<span class="k"> rating</span></span><span class="st">Google Play<br>App Store</span><span class="up muted">23 Nov 2026</span></span><span class="caret" aria-hidden="true">+</span></summary><div class="open"><div><p class="tag">Picture cross logic puzzles solved without guessing. Color, classic, offline.</p><p class="acts"><a class="btn" href="/go/cellwise/?s=chart">Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6829440431">App Store</a><a class="more-link" href="apps/cellwise/">About the app</a></p></div><div class="reel"><img src="apps/cellwise/shot1.jpg" alt="Cellwise – Nonogram screenshot 1" width="1080" height="1920" loading="lazy"><img src="apps/cellwise/shot2.jpg" alt="Cellwise – Nonogram screenshot 2" width="1080" height="1920" loading="lazy"><img src="apps/cellwise/shot3.jpg" alt="Cellwise – Nonogram screenshot 3" width="1080" height="1920" loading="lazy"></div></div></details></li><li class=cut><details><summary class="row"><span class="pos">5</span><img class="icon" src="apps/leaftag/icon.png" alt="" width="52" height="52"><span class="name"><b>Leaftag</b><span class="muted">House &amp; Home</span></span><span class="cols"><span class="dl">10+<span class="k"> downloads</span></span><span class="rt">4.6<span class="k"> rating</span></span><span class="st">Google Play<br>App Store</span><span class="up muted">4 Dec 2026</span></span><span class="caret" aria-hidden="true">+</span></summary><div class="open"><div><p class="tag">Plant watering reminder that learns from your soil checks, plus a light meter.</p><p class="acts"><a class="btn" href="/go/leaftag/?s=chart">Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6829852900">App Store</a><a class="more-link" href="apps/leaftag/">About the app</a></p></div><div class="reel"><img src="apps/leaftag/shot1.png" alt="Leaftag screenshot 1" width="1080" height="1920" loading="lazy"><img src="apps/leaftag/shot2.png" alt="Leaftag screenshot 2" width="1080" height="1920" loading="lazy"><img src="apps/leaftag/shot3.png" alt="Leaftag screenshot 3" width="1080" height="1920" loading="lazy"></div></div></details></li><li><details><summary class="row"><span class="pos">6</span><img class="icon" src="apps/quillmark/icon.png" alt="" width="52" height="52"><span class="name"><b>Sign PDF &amp; Stamp – Quillmark</b><span class="muted">Productivity</span></span><span class="cols"><span class="dl">10+<span class="k"> downloads</span></span><span class="rt">New<span class="k"> rating</span></span><span class="st">Google Play</span><span class="up muted">17 Nov 2026</span></span><span class="caret" aria-hidden="true">+</span></summary><div class="open"><div><p class="tag">Sign PDF documents offline: e-signature, initials &amp; company stamp. No account.</p><p class="acts"><a class="btn" href="/go/quillmark/?s=chart">Google Play</a><a class="more-link" href="apps/quillmark/">About the app</a></p></div><div class="reel"><img src="apps/quillmark/shot1.jpg" alt="Sign PDF &amp; Stamp – Quillmark screenshot 1" width="1080" height="1920" loading="lazy"><img src="apps/quillmark/shot2.jpg" alt="Sign PDF &amp; Stamp – Quillmark screenshot 2" width="1080" height="1920" loading="lazy"><img src="apps/quillmark/shot3.jpg" alt="Sign PDF &amp; Stamp – Quillmark screenshot 3" width="1080" height="1920" loading="lazy"></div></div></details></li><li><details><summary class="row"><span class="pos">7</span><img class="icon" src="apps/unskein/icon.png" alt="" width="52" height="52"><span class="name"><b>Unskein – Rope Untangle Puzzle</b><span class="muted">Puzzle</span></span><span class="cols"><span class="dl">10+<span class="k"> downloads</span></span><span class="rt">New<span class="k"> rating</span></span><span class="st">Google Play<br>App Store</span><span class="up muted">3 Dec 2026</span></span><span class="caret" aria-hidden="true">+</span></summary><div class="open"><div><p class="tag">Untie knots: a calm knot puzzle and tangle rope brain teaser. Offline, no timers</p><p class="acts"><a class="btn" href="/go/unskein/?s=chart">Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6835152214">App Store</a><a class="more-link" href="apps/unskein/">About the app</a></p></div><div class="reel"><img src="apps/unskein/shot1.jpg" alt="Unskein – Rope Untangle Puzzle screenshot 1" width="1080" height="1920" loading="lazy"><img src="apps/unskein/shot2.jpg" alt="Unskein – Rope Untangle Puzzle screenshot 2" width="1080" height="1920" loading="lazy"><img src="apps/unskein/shot3.jpg" alt="Unskein – Rope Untangle Puzzle screenshot 3" width="1080" height="1920" loading="lazy"></div></div></details></li><li><details><summary class="row"><span class="pos">8</span><img class="icon" src="apps/slipway/icon.png" alt="" width="52" height="52"><span class="name"><b>Pressout – Arrow Escape Puzzle</b><span class="muted">Puzzle</span></span><span class="cols"><span class="dl">5+<span class="k"> downloads</span></span><span class="rt">4.1<span class="k"> rating</span></span><span class="st">Google Play</span><span class="up muted">5 Dec 2026</span></span><span class="caret" aria-hidden="true">+</span></summary><div class="open"><div><p class="tag">Tap snake arrows out of the maze to print a picture. Daily board, no wifi.</p><p class="acts"><a class="btn" href="/go/slipway/?s=chart">Google Play</a><a class="more-link" href="apps/slipway/">About the app</a></p></div><div class="reel"><img src="apps/slipway/shot1.jpg" alt="Pressout – Arrow Escape Puzzle screenshot 1" width="540" height="960" loading="lazy"><img src="apps/slipway/shot2.jpg" alt="Pressout – Arrow Escape Puzzle screenshot 2" width="540" height="960" loading="lazy"><img src="apps/slipway/shot3.jpg" alt="Pressout – Arrow Escape Puzzle screenshot 3" width="540" height="960" loading="lazy"></div></div></details></li></ol></section>
-<section class="under" id="next"><h2>Coming up</h2><p>Finishing their tests before they open to everyone on Google Play.</p><ul><li><a href="apps/pupstamp/"><img class="icon" src="apps/pupstamp/icon.png" alt="" width="44" height="44"><b>Pupstamp</b><span>In review at Google Play. Puppy training with a dog clicker, 5-minute card lessons and a 21-day plan</span></a></li><li><a href="apps/tithiwise/"><img class="icon" src="apps/tithiwise/icon.png" alt="" width="44" height="44"><b>Tithiwise</b><span>In closed testing. Tithi, choghadiya and festival dates for your own city and sunrise, offline</span></a></li></ul></section>
-<footer class="sign" id="contact">
-<p>Ideas, bugs, a kind word: write to us.</p>
-<a class="mail" href="mailto:infivlabs@gmail.com">infivlabs@gmail.com</a>
-<nav aria-label="Site"><a href="/privacy/">Website privacy</a><a href="https://play.google.com/store/apps/developer?id=InfiV+Labs">InfiV Labs on Google Play</a></nav>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div class="cols"><div><b>Games</b><ul><li><a href="apps/fartchaos/">Fart Chaos</a></li><li><a href="apps/dustronauts/">Dustronauts</a></li><li><a href="apps/sudokukoan/">Sudoku Koan</a></li><li><a href="apps/cellwise/">Cellwise</a></li><li><a href="apps/unskein/">Unskein</a></li><li><a href="apps/slipway/">Pressout</a></li></ul></div><div><b>Apps</b><ul><li><a href="apps/leaftag/">Leaftag</a></li><li><a href="apps/quillmark/">Sign PDF &amp; Stamp</a></li></ul></div><div><b>Coming soon</b><ul><li><a href="apps/pupstamp/">Pupstamp</a></li><li><a href="apps/tithiwise/">Tithiwise</a></li></ul></div><div><b>InfiV Labs</b><ul><li><a href="mailto:infivlabs@gmail.com">Contact</a></li><li><a href="/privacy/">Website privacy</a></li><li><a href="https://play.google.com/store/apps/developer?id=InfiV+Labs">Google Play</a></li></ul></div></div>
+<p>Copyright © 2026 InfiV Labs. Numbers from the public Google Play listings, checked 6 Dec 2026.</p>
+</div>
 </footer>
+<script>
+document.documentElement.classList.add("js");
+(function () {
+  var show = document.querySelector(".show"), slides = show ? show.querySelectorAll(".slide") : [], tabs = show ? show.querySelectorAll(".tab") : [];
+  var still = matchMedia("(prefers-reduced-motion: reduce)").matches, at = 0, timer;
+  function go(n) {
+    at = (n + slides.length) % slides.length;
+    slides.forEach(function (s, i) { s.classList.toggle("on", i === at); s.inert = i !== at; });
+    tabs.forEach(function (t, i) { t.setAttribute("aria-selected", i === at); var bar = t.querySelector(".prog i"); bar.style.animation = "none"; bar.offsetWidth; bar.style.animation = ""; });
+    clearTimeout(timer);
+    if (!still && !show.classList.contains("paused")) timer = setTimeout(function () { go(at + 1); }, 7000);
+  }
+  if (slides.length) {
+    tabs.forEach(function (t, i) { t.addEventListener("click", function () { go(i); }); });
+    show.addEventListener("mouseenter", function () { show.classList.add("paused"); clearTimeout(timer); });
+    show.addEventListener("mouseleave", function () { show.classList.remove("paused"); go(at); });
+    go(0);
+  }
+  var seen = new IntersectionObserver(function (items) {
+    items.forEach(function (item) { if (item.isIntersecting) { item.target.classList.add("in"); seen.unobserve(item.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".rv").forEach(function (el) { seen.observe(el); });
+})();
+</script>
 
 </body>
 </html>
