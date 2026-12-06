@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dustronauts</title>
+<title>Dustronauts: Clean Moon Idle</title>
 <style>
-:root{--paper:#f4efe6;--shelf:#e9e1d3;--ink:#1d1b18;--muted:#5d564c;--accent:#c4421d;--line:#d6ccbb;
---display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--paper:#171512;--shelf:#221f1a;--ink:#ede6da;--muted:#a89f92;--accent:#f07a52;--line:#3a352d}}
+:root{--paper:#f5f5f1;--shelf:#e9e9e3;--ink:#0c0c0c;--muted:#56564f;--accent:#0c0c0c;--line:#cfcfc6;--hi:#ffe03a;
+--display:"Avenir Next Condensed","Helvetica Neue Condensed","Roboto Condensed","Arial Narrow",sans-serif-condensed,system-ui,sans-serif;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--paper:#0d0d0c;--shelf:#1b1b19;--ink:#f0f0ea;--muted:#a3a39b;--accent:#f0f0ea;--line:#30302c}}
 body{font-family:system-ui,sans-serif;max-width:680px;margin:2rem auto;padding:0 1.25rem;line-height:1.55;color:var(--ink);background:var(--paper);overflow-wrap:break-word}
 a{overflow-wrap:anywhere}
-h1,h2,h3{font-family:var(--display);line-height:1.15}a{color:var(--accent)}
+h1,h2,h3{font-family:var(--display);font-weight:800;font-stretch:condensed;line-height:1.08;letter-spacing:-.005em}a{color:var(--accent)}
 .back a{color:var(--muted);text-decoration:none;display:inline-block;padding:.75rem 0}.back a::before{content:"← "}
 .icon{border-radius:22%;display:block}
 .lead{font-size:1.15rem;color:var(--muted)}
@@ -19,73 +19,109 @@ h1,h2,h3{font-family:var(--display);line-height:1.15}a{color:var(--accent)}
 .stamp{display:inline-block;padding:.15rem .55rem;border:2px solid currentColor;border-radius:3px;font-size:.8rem;font-weight:700;color:var(--muted)}
 .stamp-live{color:#2f7a4a}.stamp-review{color:#8a5a00}.stamp-testing{color:var(--accent)}
 @media (prefers-color-scheme:dark){.stamp-live{color:#7cc89a}.stamp-review{color:#e2b45c}}
-.home{--paper:#0f0e0c;--surface:#1a1815;--ink:#f2ede4;--muted:#b0a797;--accent:#ff7a50;--line:#2e2a24;
-max-width:1100px;color-scheme:dark;margin-top:0}
-html:has(.home),.home{overflow-x:clip}
-.hero{position:relative;padding:2.5rem 0 2rem;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:-30% -40% -10%;z-index:-1;pointer-events:none;
-background:radial-gradient(40% 45% at 25% 35%,rgba(255,122,80,.22),transparent 70%),radial-gradient(35% 40% at 75% 55%,rgba(63,179,154,.16),transparent 70%);
-animation:drift 16s ease-in-out infinite alternate}
-.wordmark{font-weight:800;letter-spacing:-.02em;font-size:1.05rem;margin:0}
-.hero h1{font-size:clamp(2.2rem,min(11vw,13vh),5.4rem);font-weight:700;letter-spacing:-.025em;line-height:1.02;margin:.7rem 0 1rem;max-width:14ch}
-.hero h1 span{display:inline-block;animation:rise .7s calc(var(--w)*70ms) cubic-bezier(.2,.7,.2,1) both}
-.hero h1 span:nth-child(n+5){background:linear-gradient(90deg,#ff7a50,#ffc46b,#ff7a50) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
-animation:rise .7s calc(var(--w)*70ms) cubic-bezier(.2,.7,.2,1) both,shimmer 5s 1.2s linear infinite}
-.hero .lead{max-width:34rem;margin:0;animation:rise .7s .5s cubic-bezier(.2,.7,.2,1) both}
-.ticker{overflow:hidden;border-block:1px solid var(--line);margin:0 -1.25rem;padding:.7rem 0;font-weight:700;font-size:.9rem;color:var(--muted);white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.ticker p{display:inline-block;margin:0;animation:ticker 26s linear infinite}
-.ticker span{padding:0 1.1rem}.ticker span::after{content:"✦";color:var(--accent);padding-left:2.2rem}
+.home{max-width:1100px;margin-top:0}
+html:has(.home){overflow-x:clip}
 section h2{font-size:1.5rem;margin:2.2rem 0 1rem}
-.shelf{list-style:none;padding:0;margin:0;display:grid;gap:1.5rem}
-.shelf li{animation:rise .8s calc(.6s + var(--i)*140ms) cubic-bezier(.2,.7,.2,1) both}
-@property --spread{syntax:"<number>";inherits:true;initial-value:0}
-.app{position:relative;isolation:isolate;display:grid;overflow:hidden;border-radius:24px;color:inherit;text-decoration:none;
-transition:transform .2s ease;-webkit-tap-highlight-color:transparent}
-.app::before{content:"";position:absolute;inset:-100%;z-index:-2;background:conic-gradient(var(--line) 0 55%,#ff7a50 72%,#ffc46b 82%,var(--line) 100%);animation:turn 7s linear infinite}
-.app::after{content:"";position:absolute;inset:2px;z-index:-1;border-radius:22px;background:var(--surface)}
-.app:active{transform:scale(.98)}
-.info{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;padding:1.5rem 1.4rem .5rem}
-.info .icon{width:72px;height:72px;box-shadow:0 10px 24px -8px rgba(0,0,0,.6);animation:bob 5s ease-in-out infinite alternate}
-.info b{font-family:var(--display);font-size:1.9rem;line-height:1.1;color:var(--ink)}
-.info>span:not(.stamp){color:var(--muted)}
-.home .stamp-live{color:#7cc89a}.home .stamp-review{color:#e2b45c}
-.app .stamp{animation:stamp .5s calc(1.2s + var(--i)*140ms) cubic-bezier(.3,1.4,.5,1) both}
-.fan{position:relative;aspect-ratio:1/.85;max-height:300px;animation:breathe 7s 2s ease-in-out infinite;transition:--spread .5s}
-.fan img{position:absolute;left:50%;bottom:-60px;width:min(44%,170px);height:auto;border-radius:18px;box-shadow:0 18px 36px -10px rgba(0,0,0,.65);
-translate:calc(var(--x)*(1 + var(--spread)*.35)) var(--y);rotate:calc(var(--r)*(1 + var(--spread)*.5));animation:bob 4.5s ease-in-out infinite alternate}
-.fan img:nth-child(1){--x:-120%;--y:24px;--r:-11deg;animation-delay:-1.5s}
-.fan img:nth-child(2){--x:-50%;--y:-12px;--r:0deg;z-index:1}
-.fan img:nth-child(3){--x:20%;--y:24px;--r:11deg;animation-delay:-3s}
-.poster{padding:0 1.4rem 1.4rem}.poster img{width:100%;height:auto;border-radius:12px}
-@media (hover:hover){.app:hover .fan{animation-play-state:paused;--spread:1}}
-@media (min-width:720px){.app{grid-template-columns:1fr 1.15fr;min-height:420px}.info{justify-content:center;padding:2.5rem}.fan{aspect-ratio:auto}
-.fan img{width:min(30%,190px);bottom:-60px}.info .icon{width:88px;height:88px}.info b{font-size:2.4rem}}
-tbody tr{animation:rise .5s calc(var(--i)*50ms) ease-out both}
-.table{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px}
-th,td{text-align:left;padding:.55rem .75rem .55rem 0;border-bottom:1px solid var(--line);vertical-align:middle}
-th{font-size:.85rem;color:var(--muted)}
-@media (max-width:599px){table{min-width:0}thead{display:none}tbody tr{display:grid;grid-template-columns:40px 1fr auto;column-gap:.85rem;align-items:center;padding:.6rem 0;border-bottom:1px solid var(--line)}
-td{border:0;padding:0}td:first-child{grid-row:span 3}td:nth-child(2){grid-column:2/4;font-weight:600}td:nth-child(3){grid-column:2;color:var(--muted);font-size:.9rem}td:nth-child(4){grid-column:3;grid-row:2;justify-self:end}td:nth-child(5){grid-column:2/4}}td a{display:inline-block;padding:.75rem 0;margin-right:.6rem}td .icon{width:40px;height:40px}
+.fan{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 .5rem}
+.fan img{flex:none;height:clamp(260px,42vw,460px);width:auto;scroll-snap-align:start;border-radius:8px;border:1px solid var(--line)}
+.table{overflow-x:auto}.home table{border-collapse:collapse;width:100%;min-width:560px}
+.home th,.home td{text-align:left;padding:.55rem .75rem .55rem 0;border-bottom:1px solid var(--line);vertical-align:middle}
+.home th{font-size:.85rem;color:var(--muted)}
+@media (max-width:599px){.home table{min-width:0}.home thead{display:none}.home tbody tr{display:grid;grid-template-columns:40px 1fr auto;column-gap:.85rem;align-items:center;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.home td{border:0;padding:0}.home td:first-child{grid-row:span 3}.home td:nth-child(2){grid-column:2/4;font-weight:600}.home td:nth-child(3){grid-column:2;color:var(--muted);font-size:.9rem}.home td:nth-child(4){grid-column:3;grid-row:2;justify-self:end}.home td:nth-child(5){grid-column:2/4}}.home td a{display:inline-block;padding:.75rem 0;margin-right:.6rem}.home td .icon{width:40px;height:40px}
+.doc{--card:#ffffff;--deep:#0c0c0c;--accent:var(--deep);max-width:1120px;margin:0 auto;padding:0 1.25rem 1rem}
+@media (prefers-color-scheme:dark){.doc{--card:#161615;--accent:var(--lift,#f0f0ea)}}
+.top{display:flex;align-items:center;flex-wrap:wrap;padding:.5rem 0;border-bottom:3px solid var(--ink);font-size:.95rem}
+.top a{padding:.7rem 0;text-decoration:none}.mark{font:800 1.3rem/1 var(--display);font-stretch:condensed;text-transform:uppercase;color:#0c0c0c!important;background:var(--hi);padding:.15rem .3rem!important}
+.trail{color:var(--muted)}.trail::before{content:"/";margin:0 .7rem;color:var(--line)}
+.doc .button{background:var(--deep);color:#fff;border-radius:3px;padding:.85rem 1.3rem}.doc .button:hover{background:var(--hi);color:#0c0c0c}
+.doc .button:active{transform:scale(.97)}
+.hero-app{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:2.5rem 0 1rem;align-items:center}
+.hero-app h1{font-size:clamp(2.1rem,4.4vw,3.4rem);text-transform:uppercase;line-height:.95;margin:1rem 0 .7rem;max-width:18ch}
+.hero-app .icon{width:88px;height:88px}
+.hero-app .lead{max-width:36rem;margin:0 0 1.4rem}
+.app-facts{display:flex;flex-wrap:wrap;margin:0 0 1.4rem;border-top:1px solid var(--ink)}
+.app-facts div{padding:.55rem 1.1rem .55rem 0;margin-right:1.1rem;border-right:1px solid var(--line)}.app-facts div:last-child{border-right:0}
+.app-facts dt{font-size:.78rem;color:var(--muted)}.app-facts dd{margin:0;font:800 1.45rem/1.1 var(--display);font-stretch:condensed}
+.actions{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin:0}
+.stage{min-width:0}
+@media (min-width:860px){.hero-app{grid-template-columns:1.05fr 1fr;min-height:480px}}
+.prose{max-width:68ch;font-size:1.075rem;line-height:1.72}
+.prose h2{font-size:1.8rem;letter-spacing:-.01em;margin:2.8rem 0 .8rem;scroll-margin-top:1rem}
+.prose h3{font-family:system-ui,sans-serif;font-size:1.13rem;margin:1.9rem 0 .35rem}
+.prose ul{padding-left:1.2rem}.prose li{margin:.45rem 0}.prose li::marker{color:var(--accent)}
+.prose ol{counter-reset:step;list-style:none;padding:0}
+.prose ol>li{counter-increment:step;position:relative;padding-left:2.7rem;margin:.9rem 0}
+.prose ol>li::before{content:counter(step);position:absolute;left:0;top:.15rem;width:1.85rem;height:1.85rem;border-radius:50%;background:var(--deep);color:#fff;font:700 .88rem/1.85rem system-ui,sans-serif;text-align:center}
+.prose .table{margin:1.6rem 0;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.prose table{border-collapse:collapse;width:100%;font-size:.95rem;line-height:1.45}
+.prose th{background:var(--shelf);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:left}
+.prose th,.prose td{padding:.7rem .95rem;border-bottom:1px solid var(--line);vertical-align:top}
+.prose tbody tr:last-child td{border-bottom:0}.prose td:first-child{font-weight:600}
+.prose blockquote{margin:1.8rem 0;padding:1rem 1.25rem 1rem 3rem;position:relative;border-radius:14px;background:color-mix(in oklab,var(--accent) 9%,var(--card));border:1px solid color-mix(in oklab,var(--accent) 28%,transparent);font-size:.98rem}
+.prose blockquote::before{content:"i";position:absolute;left:1.05rem;top:1.15rem;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--deep);color:#fff;font:700 .8rem/1.3rem Georgia,serif;text-align:center}
+.prose blockquote p{margin:0}
+.prose b{color:var(--ink)}.prose code{font:.9em ui-monospace,Menlo,monospace;padding:.1em .35em;border-radius:5px;background:var(--shelf);overflow-wrap:anywhere}
+.head{padding:2.8rem 0 2rem;max-width:48rem}
+.kicker{display:flex;align-items:center;gap:.6rem;margin:0;font-size:.82rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.kicker img{width:30px;height:30px;border-radius:22%}
+.head h1{font-size:clamp(2.05rem,4.8vw,3.4rem);letter-spacing:-.02em;margin:.8rem 0 .9rem}
+.standfirst{font-size:1.24rem;line-height:1.5;color:var(--muted);margin:0 0 1.1rem}
+.meta{margin:0;font-size:.9rem;color:var(--muted)}.meta span+span::before{content:"·";margin:0 .55rem}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;border-top:1px solid var(--line);padding-top:.5rem}
+.toc{display:none}
+@media (min-width:980px){.layout{grid-template-columns:minmax(0,1fr) 300px;gap:4rem}.rail{position:sticky;top:1.5rem;align-self:start;padding-top:2.4rem}
+.toc{display:block;margin-bottom:1.5rem}}
+.toc b{font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.toc ol{list-style:none;padding:0;margin:.7rem 0 0;border-left:2px solid var(--line)}
+.toc a{display:block;margin-left:-2px;padding:.35rem 0 .35rem 1rem;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-size:.93rem;line-height:1.4}
+.toc a:hover{color:var(--ink);border-left-color:var(--accent)}
+.get{display:grid;grid-template-columns:auto 1fr;gap:.2rem .9rem;align-items:center;padding:1.4rem;border-radius:4px;border:2px solid var(--ink);background:var(--card)}
+.get .icon{grid-row:span 2;width:58px;height:58px}
+.get b{font-family:var(--display);font-size:1.35rem;line-height:1.15}.get small{color:var(--muted)}
+.get p{grid-column:1/-1;margin:.8rem 0 1rem;color:var(--muted);font-size:.95rem;line-height:1.5}
+.get .button{grid-column:1/-1;text-align:center}
+.cards{margin:3.5rem 0 1rem}.cards h2{font-size:1.65rem;margin-bottom:1.1rem}
+.cards ul{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.cards a{display:flex;flex-direction:column;gap:.55rem;height:100%;box-sizing:border-box;padding:1.3rem 1.3rem 1.1rem;border-radius:4px;border:1px solid var(--line);
+background:var(--card);color:var(--ink);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.cards b{font-family:var(--display);font-size:1.22rem;line-height:1.25}.cards span{color:var(--muted);font-size:.94rem;line-height:1.5}
+.cards i{margin-top:auto;padding-top:.4rem;font-style:normal;font-weight:700;font-size:.9rem;color:var(--accent)}
+@media (hover:hover){.cards a:hover{border-color:var(--ink);background:var(--hi);color:#0c0c0c}.cards a:hover span,.cards a:hover i{color:#0c0c0c}}
+.foot{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin:4rem 0 1rem;padding-top:.6rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--muted)}
+.foot a{color:var(--muted);padding:.75rem 0;display:inline-block}
+.prose td:empty{height:2.3rem}
+@media print{.top,.rail,.cards,.foot,.stage,.actions,.kicker img{display:none!important}.doc{max-width:none;padding:0}
+.layout{display:block;border:0}.prose{max-width:none;font-size:11pt}.prose .table{break-inside:avoid}.prose td:empty{height:9mm}
+.prose a{color:inherit}*{animation:none!important;box-shadow:none!important}}
 footer{margin:3rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted)}
 @keyframes rise{from{opacity:0;transform:translateY(.6em)}}
-@keyframes drift{to{transform:translate(8%,6%) rotate(8deg)}}
-@keyframes shimmer{to{background-position:-200% 0}}
-@keyframes ticker{to{transform:translateX(-50%)}}
-@keyframes turn{to{transform:rotate(1turn)}}
 @keyframes bob{to{transform:translateY(-10px)}}
 @keyframes breathe{0%,30%,100%{--spread:0}50%,80%{--spread:1}}
 @keyframes draw{from{transform:scaleX(0)}}
-@keyframes stamp{0%{opacity:0;transform:scale(1.9) rotate(-12deg)}60%{opacity:1;transform:scale(.94) rotate(-1deg)}100%{transform:rotate(-2deg)}}
 @media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 </style>
+<meta name="description" content="Sweep the Moon clean with a tiny duster, then robots, rides and a whole base.">
+<link rel="canonical" href="https://infivlabs.github.io/apps/dustronauts/">
+<meta property="og:site_name" content="InfiV Labs">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://infivlabs.github.io/apps/dustronauts/">
+<meta property="og:title" content="Dustronauts: Clean Moon Idle">
+<meta property="og:description" content="Sweep the Moon clean with a tiny duster, then robots, rides and a whole base.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://infivlabs.github.io/apps/dustronauts/feature.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "@id": "https://infivlabs.github.io/apps/dustronauts/#app", "name": "Dustronauts", "description": "Sweep the Moon clean with a tiny duster, then robots, rides and a whole base.", "url": "https://infivlabs.github.io/apps/dustronauts/", "operatingSystem": "Android", "publisher": {"@type": "Organization", "@id": "https://infivlabs.github.io/#org", "name": "InfiV Labs", "url": "https://infivlabs.github.io/", "email": "infivlabs@gmail.com"}, "downloadUrl": "https://play.google.com/store/apps/details?id=com.infivlabs.dustronauts"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfiV Labs", "item": "https://infivlabs.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Dustronauts", "item": "https://infivlabs.github.io/apps/dustronauts/"}]}]}</script>
 </head>
-<body>
-<p class="back"><a href="/">InfiV Labs</a></p>
-<img class="icon" src="icon.png" alt="" width="96" height="96">
+<body class="doc">
+<header class="top"><a class="mark" href="/">InfiV Labs</a><span class="trail">Dustronauts</span></header>
+<section class="hero-app"><div><img class="icon" src="icon.png" alt="" width="88" height="88">
 <h1>Dustronauts</h1>
 <p class="lead">Sweep the Moon clean with a tiny duster, then robots, rides and a whole base.</p>
-<p><a class="button" href="/go/dustronauts/?s=site">Get it on Google Play</a> <span class="stamp stamp-live">Live on Google Play</span></p>
-<p class="links"><a href="privacy/">Privacy policy</a> · <a href="terms/">Terms of use</a></p>
-<p class="links">Support: <a href="mailto:infivlabs@gmail.com">infivlabs@gmail.com</a></p>
+<dl class="app-facts"><div><dt>Downloads</dt><dd>10+</dd></div><div><dt>Rating</dt><dd>4.3</dd></div><div><dt>Genre</dt><dd>Simulation</dd></div><div><dt>Updated</dt><dd>4 Dec 2026</dd></div></dl>
+<p class="actions"><a class="button" href="/go/dustronauts/?s=site">Get it on Google Play</a><span class="stamp stamp-live">Live on Google Play</span></p></div><div class="stage"><span class="fan"><img src="shot1.jpg" alt="Dustronauts screenshot 1" loading="lazy"><img src="shot2.jpg" alt="Dustronauts screenshot 2" loading="lazy"><img src="shot3.jpg" alt="Dustronauts screenshot 3" loading="lazy"><img src="shot4.jpg" alt="Dustronauts screenshot 4" loading="lazy"></span></div></section>
+<section class="cards"><h2>Guides</h2><ul><li><a href="/apps/dustronauts/what-is-moon-dust-made-of/" lang="en"><b>What is moon dust made of?</b><span>What moon dust is made of: crushed rock, minerals, glass and agglutinates, why the grains are sharp and clingy, and why NASA treats lunar dust as a hazard.</span><i>Read the guide →</i></a></li><li><a href="/apps/dustronauts/cleaning-simulator-games-android/" lang="en"><b>Cleaning simulator games on Android: the PC hits and what to play instead</b><span>Cleaning simulator games on Android: which PC cleaning hits have a phone version, which don&#x27;t, and what to play on Android instead.</span><i>Read the guide →</i></a></li><li><a href="/apps/dustronauts/satisfying-cleaning-games/" lang="en"><b>Satisfying cleaning games: why they work and what to look for</b><span>Satisfying cleaning games turn grime into clean surface you can see. What makes them relaxing, the kinds on Android, and the warning signs of a bad one.</span><i>Read the guide →</i></a></li><li><a href="/apps/dustronauts/offline-idle-games-android/" lang="en"><b>Offline idle games for Android: what &quot;offline&quot; really means</b><span>Offline idle games for Android: the difference between playing without Wi-Fi and earning while closed, a two-minute test, and what to expect from ads.</span><i>Read the guide →</i></a></li></ul></section>
+
+<footer class="foot"><a href="/">InfiV Labs</a><a href="/apps/dustronauts/privacy/">Privacy policy</a><a href="/apps/dustronauts/terms/">Terms of use</a><a href="mailto:infivlabs@gmail.com">infivlabs@gmail.com</a></footer>
 </body>
 </html>
