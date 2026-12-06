@@ -47,7 +47,6 @@ box-shadow:0 24px 48px -30px color-mix(in oklab,var(--glow) 70%,transparent);tra
 .pick:active{transform:scale(.98)}
 @media (hover:hover){.pick:hover{transform:translateY(-4px);border-color:var(--glow)}.pick:hover .peek img{translate:0 4%}}
 .pick .rank{position:absolute;top:.9rem;right:1.2rem;font:700 2.6rem/1 var(--display);color:var(--glow);opacity:.35}
-.pick .why{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--glow)}
 .pick .icon{width:64px;height:64px;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
 .pick b{font-family:var(--display);font-size:1.5rem;line-height:1.15;color:var(--ink)}
 .pick .tag{color:var(--muted);font-size:.95rem;line-height:1.45}
@@ -56,6 +55,7 @@ box-shadow:0 24px 48px -30px color-mix(in oklab,var(--glow) 70%,transparent);tra
 .peek{align-self:stretch;display:flex;justify-content:center;height:190px;margin-top:auto;padding-top:1rem;overflow:hidden}
 .peek img{width:62%;max-width:190px;height:auto;align-self:flex-start;border-radius:16px 16px 0 0;translate:0 10%;transition:translate .3s ease;
 box-shadow:0 -6px 30px -8px rgba(0,0,0,.6)}
+.peek.wide{align-items:center}.peek.wide img{width:100%;max-width:none;align-self:center;border-radius:12px;translate:none}
 @media (max-width:599px){.top-apps{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;
 margin-inline:-1.25rem;padding:0 1.25rem .6rem;scroll-padding-inline:1.25rem;scrollbar-width:none}.top-apps::-webkit-scrollbar{display:none}.top-apps li{scroll-snap-align:start}.peek{height:160px}}
 .shelf{list-style:none;padding:0;margin:0;display:grid;gap:1.5rem}
@@ -175,9 +175,9 @@ footer{margin:3rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line);colo
 <tbody>
 <tr style="--i:0"><td><img class="icon" src="/apps/cellwise/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/cellwise/">Cellwise – Nonogram</a></td><td>D08</td><td><span class="stamp stamp-live">Live on Google Play</span></td><td><a href="/apps/cellwise/privacy/">Privacy</a> <a href="/apps/cellwise/terms/">Terms</a></td></tr>
 <tr style="--i:1"><td><img class="icon" src="/apps/codelamp/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/codelamp/">Codelamp</a></td><td>E02</td><td>Not released</td><td><a href="/apps/codelamp/privacy/">Privacy</a> <a href="/apps/codelamp/terms/">Terms</a></td></tr>
-<tr style="--i:2"><td><img class="icon" src="/apps/dustronauts/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/dustronauts/">Dustronauts</a></td><td></td><td><span class="stamp stamp-testing">In closed testing</span></td><td><a href="/apps/dustronauts/privacy/">Privacy</a> <a href="/apps/dustronauts/terms/">Terms</a></td></tr>
+<tr style="--i:2"><td><img class="icon" src="/apps/dustronauts/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/dustronauts/">Dustronauts</a></td><td></td><td><span class="stamp stamp-live">Live on Google Play</span></td><td><a href="/apps/dustronauts/privacy/">Privacy</a> <a href="/apps/dustronauts/terms/">Terms</a></td></tr>
 <tr style="--i:3"><td><img class="icon" src="/apps/evensies/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/evensies/">Evensies – Group Expense Split</a></td><td>C07</td><td>Not released</td><td><a href="/apps/evensies/privacy/">Privacy</a> <a href="/apps/evensies/terms/">Terms</a></td></tr>
-<tr style="--i:4"><td><img class="icon" src="/apps/fartchaos/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/fartchaos/">Fart Chaos</a></td><td>fart</td><td><span class="stamp stamp-testing">In closed testing</span></td><td><a href="/apps/fartchaos/privacy/">Privacy</a> <a href="/apps/fartchaos/terms/">Terms</a></td></tr>
+<tr style="--i:4"><td><img class="icon" src="/apps/fartchaos/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/fartchaos/">Fart Chaos</a></td><td>fart</td><td><span class="stamp stamp-live">Live on Google Play</span></td><td><a href="/apps/fartchaos/privacy/">Privacy</a> <a href="/apps/fartchaos/terms/">Terms</a></td></tr>
 <tr style="--i:5"><td><img class="icon" src="/apps/hourplate/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/hourplate/">Hourplate</a></td><td>B01</td><td>Not released</td><td><a href="/apps/hourplate/privacy/">Privacy</a> <a href="/apps/hourplate/terms/">Terms</a></td></tr>
 <tr style="--i:6"><td></td><td><a href="/apps/huedistrict/">Hue District</a></td><td>hue</td><td>Not released</td><td><a href="/apps/huedistrict/privacy/">Privacy</a> <a href="/apps/huedistrict/terms/">Terms</a></td></tr>
 <tr style="--i:7"><td><img class="icon" src="/apps/leaftag/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/leaftag/">Leaftag</a></td><td>B11</td><td><span class="stamp stamp-live">Live on Google Play</span></td><td><a href="/apps/leaftag/privacy/">Privacy</a> <a href="/apps/leaftag/terms/">Terms</a></td></tr>
@@ -194,7 +194,7 @@ footer{margin:3rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line);colo
 <tr style="--i:18"><td><img class="icon" src="/apps/sudokukoan/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/sudokukoan/">Sudoku Koan</a></td><td>D02</td><td><span class="stamp stamp-live">Live on Google Play</span></td><td><a href="/apps/sudokukoan/privacy/">Privacy</a> <a href="/apps/sudokukoan/terms/">Terms</a></td></tr>
 <tr style="--i:19"><td><img class="icon" src="/apps/tallyten/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/tallyten/">Tally Ten</a></td><td>D14</td><td>Not released</td><td><a href="/apps/tallyten/privacy/">Privacy</a> <a href="/apps/tallyten/terms/">Terms</a></td></tr>
 <tr style="--i:20"><td><img class="icon" src="/apps/tithiwise/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/tithiwise/">Tithiwise</a></td><td>B08</td><td><span class="stamp stamp-testing">In closed testing</span></td><td><a href="/apps/tithiwise/privacy/">Privacy</a> <a href="/apps/tithiwise/terms/">Terms</a></td></tr>
-<tr style="--i:21"><td><img class="icon" src="/apps/unskein/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/unskein/">Unskein – Rope Untangle Puzzle</a></td><td>E28</td><td><span class="stamp stamp-review">In review at Google Play</span></td><td><a href="/apps/unskein/privacy/">Privacy</a> <a href="/apps/unskein/terms/">Terms</a></td></tr>
+<tr style="--i:21"><td><img class="icon" src="/apps/unskein/icon.png" alt="" width="40" height="40"></td><td><a href="/apps/unskein/">Unskein – Rope Untangle Puzzle</a></td><td>E28</td><td><span class="stamp stamp-live">Live on Google Play</span></td><td><a href="/apps/unskein/privacy/">Privacy</a> <a href="/apps/unskein/terms/">Terms</a></td></tr>
 </tbody>
 </table>
 </div>
