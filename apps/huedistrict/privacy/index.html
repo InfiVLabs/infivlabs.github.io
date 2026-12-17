@@ -156,41 +156,83 @@ footer{margin:3rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line);colo
 </head>
 <body>
 <h1>Brushtown: Privacy Policy</h1>
-<p>Last updated: 6 December 2026</p>
-<p>Brushtown is a game in which you paint a gray harbor town back to colour. It has no account and no sign-in, and</p>
-<p>the town itself runs entirely on your phone: InfiV Labs has no server for it and receives nothing about you or how</p>
-<p>you play. The only things that use the internet are the ads, the form that asks whether ads may be personalised,</p>
-<p>and purchases, all described below.</p>
+<p>Last updated: 17 December 2026</p>
+<p>Brushtown is a first-person game in which you paint gray towns back to colour. It has no account and no sign-in.
+Your towns, coins, tools and progress are kept on your phone. The game needs an internet connection to play; what
+goes over that connection, and to whom, is described below. InfiV Labs runs no server of its own for the game.</p>
 <h2>What stays on your phone</h2>
-<ul><li><b>Your town, your coins, your tools and gear, your settings and what you bought</b> are kept only on your phone, in</li></ul>
-<p>the game&#x27;s save. Android may include that save in your phone&#x27;s own backup to your Google account or in a transfer</p>
-<p>to a new phone; you can turn that off in Android&#x27;s backup settings. Uninstalling the game deletes it.</p>
-<ul><li><b>How many full-screen ads you have seen and when</b>, so the game can keep them at most one every four minutes and</li></ul>
-<p>six a day, and your answer to the ad consent form. These stay on your phone too.</p>
+<ul>
+<li><b>Your towns, coins, tools, outfits, settings and what you bought</b> are kept only on your phone, in the game's
+save. Android may include that save in your phone's own backup to your Google account or in a transfer to a new phone;
+you can turn that off in Android's backup settings. Uninstalling the game deletes it.</li>
+<li><b>When ads, offers and the rating card last showed</b>, so the game can space them out, and your answer to the
+consent form. These stay on your phone too.</li>
+</ul>
+<h2>Downloads (Google Play)</h2>
+<p>The first town, Bellwick, comes with the install. The other six towns download from Google Play in the background
+after the install, the same way the game itself was installed. Google Play's own terms and privacy policy cover those
+downloads.</p>
+<h2>Connection check</h2>
+<p>To know whether you are online, the game asks Android whether the phone has a working network and makes a small
+request to Google's connectivity check address (connectivitycheck.gstatic.com). Like any web request, it carries your
+phone's IP address. Nothing about you or your game is sent with it.</p>
 <h2>Ads (Google AdMob)</h2>
-<p>The game shows ads from Google AdMob in two places: a short rewarded ad when you choose one (a refill where you</p>
-<p>stand, or double pay for three minutes), and now and then a full-screen ad as you close the guide after a milestone.</p>
-<p>Remove ads, an in-app purchase, stops both: rewards are then given without an ad.</p>
-<p>To show ads, Google&#x27;s ad software on your phone sends Google your phone&#x27;s advertising ID, its IP address, the</p>
-<p>phone model and Android version, the app&#x27;s name and how you interact with the ads. In the European Economic Area,</p>
-<p>the UK, Switzerland and US states with their own privacy laws, a form from Google asks first whether ads may be</p>
-<p>personalised; your choice is kept on your phone and you can change it from the game&#x27;s guide or reset the</p>
-<p>advertising ID in Android&#x27;s settings. Google&#x27;s policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and how Google uses data</p>
-<p>from apps: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<p>The game shows ads from Google AdMob:</p>
+<ul>
+<li>a banner across the top of the screen;</li>
+<li>a full-screen ad now and then at a natural break in play (for example when an area comes alive, when you close a
+menu, or when you arrive in another town), after a few minutes of play since the last one;</li>
+<li>a rewarded ad only when you choose one, for a reward such as a paint refill or extra pay.</li>
+</ul>
+<p>Remove ads, any bundle that includes it, and the Painter's Club stop the banner and the full-screen ads. Rewarded ads
+stay your choice.</p>
+<p>To show ads, Google's ad software on your phone sends Google your phone's advertising ID, its IP address (from which
+an approximate location can be worked out), the phone model and Android version, the app's name and how you interact
+with the ads. In the European Economic Area, the UK, Switzerland and US states with their own privacy laws, a form from
+Google asks first whether ads may be personalised; your choice is kept on your phone and you can change it with Ad privacy
+in the game's shop, or reset the advertising ID in Android's settings. Google's policy:
+<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and how Google uses data from
+apps: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<h2>Analytics, crash reports and settings (Google Firebase)</h2>
+<p>The game uses Google Firebase:</p>
+<ul>
+<li><b>Firebase Analytics</b> records how the game is played: for example which areas and towns are opened and finished,
+which tools are bought, how ads load and show, and which purchases are started and completed. With these events
+Firebase receives an app instance ID (a random identifier for this install), your phone's advertising ID, its model,
+Android version, language, app version and IP address (from which an approximate location such as the country can be
+worked out).</li>
+<li><b>Firebase Crashlytics</b> sends a report when the game crashes or hits an error: what went wrong in the code, the
+phone model, Android version, app version and the same app instance ID.</li>
+<li><b>Firebase Remote Config</b> lets us change settings such as how often ads show without an update. It receives the
+app instance ID and the phone's basic details.</li>
+</ul>
+<p>We use this to see how the game is doing, fix crashes and improve it, and to measure our own ads for the game.
+Analytics and crash reports follow your answer to Google's consent form: where the form applies and you do not agree,
+they are turned off. Google's policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
+and Firebase's privacy information: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
 <h2>Purchases (Google Play and RevenueCat)</h2>
-<p>Remove ads, Gilded tools and Harbor colours are one-time purchases made through Google Play, which handles the</p>
-<p>payment; InfiV Labs never sees your card or your Google account. The game uses RevenueCat to check a purchase and</p>
-<p>to restore it on a new phone. RevenueCat receives a random identifier the game makes for your phone (not linked to</p>
-<p>your name or account), the purchase and its receipt from Google Play, your phone&#x27;s IP address, model, Android</p>
-<p>version and the game&#x27;s version. RevenueCat&#x27;s policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
-<h2>What we don&#x27;t do</h2>
-<p>No account, no analytics, no location, no contacts, no camera or microphone, and no chat. We don&#x27;t sell data and</p>
-<p>we don&#x27;t receive any from the services above about you as a person.</p>
+<p>The game sells optional extras through Google Play: one-time purchases (Remove ads, cosmetic sets, Master painter and
+bundles) and the Painter's Club, a weekly or monthly subscription that renews until you cancel it in Google Play. Google
+Play handles the payment; InfiV Labs never sees your card or your Google account.</p>
+<p>The game uses RevenueCat to check a purchase and to restore it on a new phone. RevenueCat receives a random identifier
+the game makes for your phone (not linked to your name or account), the purchase and its receipt from Google Play, your
+phone's IP address, model, Android version and the game's version. RevenueCat's policy:
+<a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
+<h2>What we don't do</h2>
+<p>No account, no contacts, no precise location, no camera or microphone, and no chat. We don't sell data, and the
+analytics we see are counts and events, not your name or account.</p>
 <h2>Children</h2>
 <p>Brushtown is not directed at children under 13, and its ads are not chosen for children.</p>
 <h2>Your choices and deleting data</h2>
-<ul><li>Turn off personalised ads with the consent form, or reset or delete your advertising ID in Android&#x27;s settings.</li><li>Uninstalling the game deletes everything it kept on your phone.</li><li>To have a purchase record deleted from RevenueCat, write to us with the purchase&#x27;s order number from your Google</li></ul>
-<p>Play receipt, and we will ask RevenueCat to delete it.</p>
+<ul>
+<li>Change your answer to the consent form with Ad privacy in the game's shop; reset or delete your advertising ID in Android's
+settings.</li>
+<li>Uninstalling the game deletes everything it kept on your phone.</li>
+<li>Firebase analytics data is kept for up to 14 months. To have the analytics or crash data for your install deleted,
+or a purchase record deleted from RevenueCat, write to us (for a purchase, include the order number from your Google
+Play receipt) and we will ask Google or RevenueCat to delete it.</li>
+<li>Cancel the Painter's Club at any time in Google Play, under Payments and subscriptions.</li>
+</ul>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted here with a new date.</p>
 <h2>Contact</h2>
