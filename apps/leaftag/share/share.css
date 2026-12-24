@@ -1,0 +1,27 @@
+@font-face{font-family:Figtree;src:url(../fonts/Figtree-latin.woff) format("woff");font-weight:300 900;font-display:swap}
+:root{--page:#fdfefd;--card:#eef3ee;--ink:#103a2c;--soft:#4a6459;--accent:#ffb488;--water:#2166e0;--button:#103a2c;--on-button:#fdfefd}
+@media (prefers-color-scheme:dark){:root{--page:#0b1410;--card:#16231c;--ink:#eaf2ec;--soft:#a6b8ad;--water:#86aef9;--button:#e3f0e6;--on-button:#0f2a20}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.5 Figtree,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.08;font-weight:800;margin:0 0 12px;text-wrap:balance;overflow-wrap:anywhere}
+h2{font-size:21px;line-height:1.25;font-weight:750;margin:0;overflow-wrap:anywhere}
+p{margin:0}
+.lead{color:var(--soft);font-size:19px;margin-bottom:28px}
+.plants{display:grid;gap:28px 16px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));list-style:none;margin:0;padding:0}
+.plants img,.one img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px;background:var(--card);margin-bottom:12px}
+.one img{max-width:420px}
+.kind,.hint{color:var(--soft);overflow-wrap:anywhere}
+.days{list-style:none;margin:8px 0;padding:0}
+.days label{display:flex;gap:12px;align-items:center;min-height:48px;font-weight:650;color:var(--water);cursor:pointer}
+.days input{width:24px;height:24px;flex:none;accent-color:var(--button)}
+.days input:checked+span{text-decoration:line-through;color:var(--soft)}
+.tips{padding-left:22px;margin:20px 0}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 14px}
+.buttons a{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:999px;background:var(--button);color:var(--on-button);font-weight:700;text-decoration:none}
+.buttons a.second{background:var(--accent);color:#103a2c}
+.get{margin-top:56px;padding:26px 24px;border-radius:28px;background:var(--card)}
+.note{color:var(--soft);font-size:15px}
+:focus-visible{outline:3px solid var(--water);outline-offset:3px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:850;font-size:20px;color:inherit;text-decoration:none;max-width:720px;margin:0 auto;padding:16px 20px 0}
+.mark img{border-radius:9px}
